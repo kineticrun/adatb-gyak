@@ -1,0 +1,561 @@
+[
+  {
+    "id": 1,
+    "fejezet": "05_Normálformák_és_Lekérdezések",
+    "kerdes": "Mi a normalizálás elsődleges célja a relációs adatbázis-tervezésben?",
+    "opciok": [
+      "Anomáliamentes relációséma előállítása a redundancia megszüntetésével.",
+      "Az adatbázis fizikai blokkméretének csökkentése.",
+      "A felhasználói jogosultságok automatikus beállítása.",
+      "Az SQL lekérdezések szintaktikai ellenőrzése."
+    ],
+    "helyes_valasz": "Anomáliamentes relációséma előállítása a redundancia megszüntetésével.",
+    "magyarazat": "A normalizálás célja olyan struktúra kialakítása, amely megelőzi a tárolási, módosítási és törlési anomáliákat."
+  },
+  {
+    "id": 2,
+    "fejezet": "05_Normálformák_és_Lekérdezések",
+    "kerdes": "Mikor áll fenn funkcionális függőség két tulajdonságtípus között?",
+    "opciok": [
+      "Ha az egyik tulajdonságtípus bármely értékéhez a másik tulajdonságtípusnak csakis egy értéke rendelhető hozzá.",
+      "Ha mindkét tulajdonságtípus tetszőlegesen sok értéket vehet fel egymástól függetlenül.",
+      "Ha az attribútumok értékei kizárólag számadatok lehetnek.",
+      "Ha mindkét attribútum kötelezően képezi a tábla elsődleges kulcsát."
+    ],
+    "helyes_valasz": "Ha az egyik tulajdonságtípus bármely értékéhez a másik tulajdonságtípusnak csakis egy értéke rendelhető hozzá.",
+    "magyarazat": "A funkcionális függőség azt jelenti, hogy az meghatározó attribútum értéke egyértelműen kijelöli a függő attribútum értékét (pl. személyi szám -> név)."
+  },
+  {
+    "id": 3,
+    "fejezet": "05_Normálformák_és_Lekérdezések",
+    "kerdes": "Mi jellemzi a kölcsönös funkcionális függőséget?",
+    "opciok": [
+      "A funkcionális függőség mindkét irányban fennáll az attribútumok között (1:1 kapcsolat).",
+      "Az attribútumok egyike sem határozza meg a másikat.",
+      "Egyik attribútum sem vehet fel NULL értéket.",
+      "A függőség csak egy harmadik attribútumon keresztül érvényesül."
+    ],
+    "helyes_valasz": "A funkcionális függőség mindkét irányban fennáll az attribútumok között (1:1 kapcsolat).",
+    "magyarazat": "Kölcsönös függőség esetén mindkét mező egyértelműen meghatározza a másikat (például a gépjármű rendszáma és motorszáma között)."
+  },
+  {
+    "id": 4,
+    "fejezet": "05_Normálformák_és_Lekérdezések",
+    "kerdes": "Milyen viszonyt jelöl a funkcionális függetlenség?",
+    "opciok": [
+      "A tulajdonságtípusok között semmilyen egyértelmű funkcionális meghatározottság nem áll fenn.",
+      "A tulajdonságtípusok kizárólag az elsődleges kulcstól függenek.",
+      "A tulajdonságtípusok értékei mindig megegyeznek.",
+      "A tulajdonságtípusok közötti kapcsolat csak nézettáblával jeleníthető meg."
+    ],
+    "helyes_valasz": "A tulajdonságtípusok között semmilyen egyértelmű funkcionális meghatározottság nem áll fenn.",
+    "magyarazat": "Funkcionális függetlenségről beszélünk, ha két tulajdonság (például a lakcím és a testmagasság) értékei között nincs meghatározottsági kapcsolat."
+  },
+  {
+    "id": 5,
+    "fejezet": "05_Normálformák_és_Lekérdezések",
+    "kerdes": "Mi a tranzitív funkcionális függőség lényege?",
+    "opciok": [
+      "Egy egyedtípuson belül egy tulajdonságtípus értékei meghatározzák egy másik tulajdonságtípus értékeit, és ezek a tulajdonságok nem képezik a kulcs részét.",
+      "A másodlagos kulcs közvetlenül meghatározza az elsődleges kulcsot.",
+      "Egy idegen kulcs két különálló adatbázist köt össze.",
+      "Az attribútum értéke automatikusan növekszik minden beszúráskor."
+    ],
+    "helyes_valasz": "Egy egyedtípuson belül egy tulajdonságtípus értékei meghatározzák egy másik tulajdonságtípus értékeit, és ezek a tulajdonságok nem képezik a kulcs részét.",
+    "magyarazat": "Tranzitív függőségről van szó, ha a kulcson kívüli attribútum határoz meg egy másik kulcson kívüli attribútumot (például FEOR kód -> szakképzettség megnevezése)."
+  },
+  {
+    "id": 6,
+    "fejezet": "05_Normálformák_és_Lekérdezések",
+    "kerdes": "Milyen négy fő utasításcsoportra osztjuk a Structured Query Language (SQL) nyelv parancsait?",
+    "opciok": [
+      "DDL (Adatdefiníciós), DML (Adatmanipulációs), DQL (Adatlekérdező), DCL (Adatvezérlő).",
+      "HTML, CSS, XML, JSON.",
+      "SELECT, FROM, WHERE, GROUP BY.",
+      "HTTP, FTP, TCP, UDP."
+    ],
+    "helyes_valasz": "DDL (Adatdefiníciós), DML (Adatmanipulációs), DQL (Adatlekérdező), DCL (Adatvezérlő).",
+    "magyarazat": "Az SQL nyelvet funkciójuk szerint adatdefiníciós (DDL), adatmanipulációs (DML), adatkezelő/lekérdező (DQL) és adatvezérlő (DCL) csoportokra osztjuk."
+  },
+  {
+    "id": 7,
+    "fejezet": "05_Normálformák_és_Lekérdezések",
+    "kerdes": "Milyen célt szolgálnak a DDL (Data Definition Language) utasítások?",
+    "opciok": [
+      "Adatbázis-objektumok (táblák, relációk, indexek) szerkezetének létrehozására, módosítására és törlésére szolgálnak.",
+      "Rekordok felvitelére és törlésére az adatbázis-táblákból.",
+      "Adatbázis-felhasználók jelszavainak titkosítására.",
+      "Összetett matematikai számítások elvégzésére a lekérdezésekben."
+    ],
+    "helyes_valasz": "Adatbázis-objektumok (táblák, relációk, indexek) szerkezetének létrehozására, módosítására és törlésére szolgálnak.",
+    "magyarazat": "A DDL parancsok (CREATE, ALTER, DROP) a struktúráért és az adatbázis-séma definíciójáért felelnek."
+  },
+  {
+    "id": 8,
+    "fejezet": "05_Normálformák_és_Lekérdezések",
+    "kerdes": "Mely SQL parancsok tartoznak a DDL utasítások közé?",
+    "opciok": [
+      "CREATE, ALTER, DROP",
+      "INSERT, UPDATE, DELETE",
+      "SELECT, FROM, WHERE",
+      "GRANT, REVOKE, DENY"
+    ],
+    "helyes_valasz": "CREATE, ALTER, DROP",
+    "magyarazat": "A DDL alapvető parancsai a CREATE (létrehozás), ALTER (módosítás) és DROP (törlés)."
+  },
+  {
+    "id": 9,
+    "fejezet": "05_Normálformák_és_Lekérdezések",
+    "kerdes": "Mi a különbség az oszlopfeltételek és a táblafeltételek között a `CREATE TABLE` DDL utasításban?",
+    "opciok": [
+      "Az oszlopfeltétel egyetlen adott oszlopra vonatkozik, míg a táblafeltétel az egész táblára (akár több oszlopra együttesen) érvényes.",
+      "Az oszlopfeltétel csak számokra, a táblafeltétel csak szövegekre alkalmazható.",
+      "Az oszlopfeltételt a tábla törlésekor adjuk meg, a táblafeltételt a létrehozáskor.",
+      "Nincs különbség, a két megfogalmazás teljesen megegyezik."
+    ],
+    "helyes_valasz": "Az oszlopfeltétel egyetlen adott oszlopra vonatkozik, míg a táblafeltétel az egész táblára (akár több oszlopra együttesen) érvényes.",
+    "magyarazat": "Az oszlopfeltételt az oszlop definíciója után írjuk, míg az összetett vagy táblaszinű korlátokat (pl. összetett PRIMARY KEY) táblafeltételként adjuk meg."
+  },
+  {
+    "id": 10,
+    "fejezet": "05_Normálformák_és_Lekérdezések",
+    "kerdes": "Milyen opciók használhatók a relációséma módosítására szolgáló `ALTER TABLE` DDL utasításban?",
+    "opciok": [
+      "ADD, MODIFY, DROP",
+      "INSERT, UPDATE, DELETE",
+      "SELECT, WHERE, HAVING",
+      "GRANT, REVOKE, DENY"
+    ],
+    "helyes_valasz": "ADD, MODIFY, DROP",
+    "magyarazat": "Az ALTER TABLE utasítással új oszlopot vagy feltételt adhatunk hozzá (ADD), meglévőt módosíthatunk (MODIFY) vagy törölhetünk (DROP)."
+  },
+  {
+    "id": 11,
+    "fejezet": "05_Normálformák_és_Lekérdezések",
+    "kerdes": "Milyen műveleteket hajthatunk végre a DML (Data Manipulation Language) utasításokkal?",
+    "opciok": [
+      "Rekordok felvitele (INSERT), módosítása (UPDATE) és törlése (DELETE) a relációkból.",
+      "Új adatbázis-kezelő szerver telepítése és konfigurálása.",
+      "Felhasználói jogosultságok osztása és visszavonása.",
+      "Indexstruktúrák fizikai lemezképeinek törlése."
+    ],
+    "helyes_valasz": "Rekordok felvitele (INSERT), módosítása (UPDATE) és törlése (DELETE) a relációkból.",
+    "magyarazat": "A DML parancsok az adatbázisban tárolt adatsorok állományának módosítását végzik."
+  },
+  {
+    "id": 12,
+    "fejezet": "05_Normálformák_és_Lekérdezések",
+    "kerdes": "Milyen szintaxissal szúrhatunk be új sort egy táblába a DML `INSERT` utasítással?",
+    "opciok": [
+      "INSERT INTO táblanév [(oszloplista)] VALUES (értéklista);",
+      "ADD ROW TO táblanév SET értéklista;",
+      "CREATE ROW IN táblanév (értéklista);",
+      "UPDATE táblanév INSERT (értéklista);"
+    ],
+    "helyes_valasz": "INSERT INTO táblanév [(oszloplista)] VALUES (értéklista);",
+    "magyarazat": "Az INSERT INTO parancsnál opcionálisan megadható a céloszlopok listája, a VALUES kulcsszó után pedig a beszúrandó értékek."
+  },
+  {
+    "id": 13,
+    "fejezet": "05_Normálformák_és_Lekérdezések",
+    "kerdes": "Mi történik a DML `UPDATE` utasítás végrehajtásakor, ha elhagyjuk a `WHERE` záradékot?",
+    "opciok": [
+      "A tábla összes sora módosításra kerül az új értékekkel.",
+      "Egyetlen sor sem módosul, és az SQL Server hibaüzenetet ad.",
+      "Csak az elsődleges kulccsal rendelkező sorok módosulnak.",
+      "Az SQL szerver automatikusan visszavonja az utasítást."
+    ],
+    "helyes_valasz": "A tábla összes sora módosításra kerül az új értékekkel.",
+    "magyarazat": "WHERE szűrőfeltétel hiányában az UPDATE utasítás a megadott értékeket a tábla kivétel nélkül minden sorszegmensére alkalmazza."
+  },
+  {
+    "id": 14,
+    "fejezet": "05_Normálformák_és_Lekérdezések",
+    "kerdes": "Mi a DQL / QL (Data Query Language) szerepe az SQL nyelvben?",
+    "opciok": [
+      "A letárolt adatok lekérdezése és a szükséges adathalmaz (eredménytábla) előállítása a SELECT utasítással.",
+      "Fizikai merevlemezek szektorainak töredezettségmentesítése.",
+      "Adatbázis-tranzakciók naplófájljainak automatikus mentése.",
+      "A szerver hálózati portjainak nyitása és zárása."
+    ],
+    "helyes_valasz": "A letárolt adatok lekérdezése és a szükséges adathalmaz (eredménytábla) előállítása a SELECT utasítással.",
+    "magyarazat": "A DQL egyetlen összetett utasításból, a SELECT-ből áll, amely bemeneti relációkon hajt végre műveleteket egy új eredménytábla előállítására."
+  },
+  {
+    "id": 15,
+    "fejezet": "05_Normálformák_és_Lekérdezések",
+    "kerdes": "Hogyan feleltethetők meg a SELECT utasítás alparancsai a relációs algebrai műveleteknek?",
+    "opciok": [
+      "SELECT = projekció, FROM = Descartes-szorzat, WHERE = szelekció, GROUP BY = csoportosítás, HAVING = csoport-szelekció.",
+      "SELECT = szelekció, FROM = projekció, WHERE = Descartes-szorzat.",
+      "SELECT = unió, FROM = metszet, WHERE = különbség.",
+      "SELECT = rendezés, FROM = illeszkedés, WHERE = projekció."
+    ],
+    "helyes_valasz": "SELECT = projekció, FROM = Descartes-szorzat, WHERE = szelekció, GROUP BY = csoportosítás, HAVING = csoport-szelekció.",
+    "magyarazat": "A lekérdező utasítás mezőlistája a projekciónak (π), a táblalistája a Descartes-szorzatnak (×), a WHERE feltétele pedig a szelekciónak (σ) felel meg."
+  },
+  {
+    "id": 16,
+    "fejezet": "05_Normálformák_és_Lekérdezések",
+    "kerdes": "Mi a SELECT lekérdező utasítás záradékainak logikai kiértékelési (végrehajtási) sorrendje?",
+    "opciok": [
+      "1. FROM -> 2. WHERE -> 3. GROUP BY -> 4. HAVING -> 5. SELECT -> 6. ORDER BY",
+      "1. SELECT -> 2. FROM -> 3. WHERE -> 4. GROUP BY -> 5. HAVING -> 6. ORDER BY",
+      "1. ORDER BY -> 2. SELECT -> 3. FROM -> 4. WHERE -> 5. GROUP BY -> 6. HAVING",
+      "1. WHERE -> 2. FROM -> 3. SELECT -> 4. HAVING -> 5. GROUP BY -> 6. ORDER BY"
+    ],
+    "helyes_valasz": "1. FROM -> 2. WHERE -> 3. GROUP BY -> 4. HAVING -> 5. SELECT -> 6. ORDER BY",
+    "magyarazat": "Az adatbázis-kezelő először kijelöli a forrást (FROM), leszűri a sorokat (WHERE), csoportosít (GROUP BY), szűri a csoportokat (HAVING), kiválasztja az oszlopokat (SELECT), végül rendezi a kimenetet (ORDER BY)."
+  },
+  {
+    "id": 17,
+    "fejezet": "05_Normálformák_és_Lekérdezések",
+    "kerdes": "Milyen helyettesítő karaktereket használhatunk SQL-ben a `LIKE` szűrőfeltétel esetén?",
+    "opciok": [
+      "Az aláhúzás (`_`) egyetlen tetszőleges karaktert, a százalékjel (`%`) pedig tetszőleges hosszúságú karakterláncot helyettesít.",
+      "A csillag (`*`) egy karaktert, a kérdőjel (`?`) tetszőleges karakterláncot helyettesít.",
+      "A dollárjel (`$`) számokat, a kettőskereszt (`#`) betűket jelöl.",
+      "A `LIKE` operátor nem használ helyettesítő karaktereket."
+    ],
+    "helyes_valasz": "Az aláhúzás (`_`) egyetlen tetszőleges karaktert, a százalékjel (`%`) pedig tetszőleges hosszúságú karakterláncot helyettesít.",
+    "magyarazat": "SQL mintaillesztésnél a `_` pontosan egy hiányzó karaktert jelent (pl. `Se_en`), míg a `%` nulla vagy több karaktert illeszt (pl. `a%`)."
+  },
+  {
+    "id": 18,
+    "fejezet": "05_Normálformák_és_Lekérdezések",
+    "kerdes": "Milyen feladatot látnak el a DCL (Data Control Language) utasítások?",
+    "opciok": [
+      "A felhasználók jogosultságait és adatvédelmi műveleteit paraméterezik (GRANT jog adására, REVOKE jog megvonására).",
+      "Új táblák és indexek sémájának fizikai felépítését végzik.",
+      "Adatbázis-rekordok szűrését és rendezését hajtják végre.",
+      "Az adatok fizikai lemezre írását végzik el."
+    ],
+    "helyes_valasz": "A felhasználók jogosultságait és adatvédelmi műveleteit paraméterezik (GRANT jog adására, REVOKE jog megvonására).",
+    "magyarazat": "A DCL segítségével szabályozhatók a hozzáférési jogok: a GRANT engedélyt ad, a REVOKE pedig visszavonja azokat."
+  },
+  {
+    "id": 19,
+    "fejezet": "05_Normálformák_és_Lekérdezések",
+    "kerdes": "Melyek a lekérdezés-fordítás legfontosabb lépései a lekérdezés-feldolgozóban?",
+    "opciok": [
+      "Elemzés (parsing), Lekérdezés átírása/logikai terv készítése, Fizikai terv előállítása.",
+      "Formázás, Nyomtatás, Archíválás.",
+      "Titkosítás, Tömörítés, Másolás.",
+      "Beszúrás, Módosítás, Törlés."
+    ],
+    "helyes_valasz": "Elemzés (parsing), Lekérdezés átírása/logikai terv készítése, Fizikai terv előállítása.",
+    "magyarazat": "A fordítás során a szintaktikai elemzésből elemző fa készül, ebből logikai lekérdezési terv, majd a végrehajtható fizikai terv."
+  },
+  {
+    "id": 20,
+    "fejezet": "05_Normálformák_és_Lekérdezések",
+    "kerdes": "Mi az elemzés (parsing) lépés feladata és eredménye a lekérdezés-fordításban?",
+    "opciok": [
+      "Megvizsgálja a lekérdezés szintaxisát és szerkezetét, valamint előállítja az elemző fát.",
+      "Kiválasztja a leggyorsabb indexet a lemezről.",
+      "Közvetlenül lefut a merevlemezen és visszaadja az eredményt.",
+      "Törli a memóriából a korábbi lekérdezések gyorsítótárát."
+    ],
+    "helyes_valasz": "Megvizsgálja a lekérdezés szintaxisát és szerkezetét, valamint előállítja az elemző fát.",
+    "magyarazat": "Az elemzés az első lépés, ahol a szintaktikai ellenőrzést követően felépül a lekérdezés szerkezetét tükröző elemző fa."
+  },
+  {
+    "id": 21,
+    "fejezet": "05_Normálformák_és_Lekérdezések",
+    "kerdes": "Mit tartalmaz a logikai lekérdezési terv (logical query plan)?",
+    "opciok": [
+      "A műveletek relációs algebrai megvalósítását és azok ekvivalens, rövidebb idő alatt végrehajtható alakját.",
+      "A fizikai lemezblokk-címeket és a memóriapufferek számát.",
+      "A felhasználó jelszavát és hálózati IP címét.",
+      "Az adatbázis mentési állományainak elérését."
+    ],
+    "helyes_valasz": "A műveletek relációs algebrai megvalósítását és azok ekvivalens, rövidebb idő alatt végrehajtható alakját.",
+    "magyarazat": "A logikai terv az elemző fából származtatott relációalgebrai kifejezésfa, amelyet optimalizáló szabályokkal hatékonyabb formára alakítanak."
+  },
+  {
+    "id": 22,
+    "fejezet": "05_Normálformák_és_Lekérdezések",
+    "kerdes": "Mivel egészül ki a fizikai lekérdezési terv (physical query plan) a logikai tervhez képest?",
+    "opciok": [
+      "Meghatározza az operátorok algoritmusait, végrehajtási sorrendjét, a relációk hozzáférési módjait és a rendezések szükségességét.",
+      "Megváltoztatja a tábla adatainak típusát.",
+      "Kijelöli a lekérdezést futtató operációs rendszer felhasználóit.",
+      "Átnevezi az adatbázis-táblákat a lemezen."
+    ],
+    "helyes_valasz": "Meghatározza az operátorok algoritmusait, végrehajtási sorrendjét, a relációk hozzáférési módjait és a rendezések szükségességét.",
+    "magyarazat": "A fizikai terv konkrét végrehajtási algoritmusokat (pl. index scan, hash join) és fizikai erőforrás-kezelést rendel a logikai operátorokhoz."
+  },
+  {
+    "id": 23,
+    "fejezet": "05_Normálformák_és_Lekérdezések",
+    "kerdes": "Mely két lépést nevezzük összefoglaló néven lekérdezés-optimalizálásnak (query optimization)?",
+    "opciok": [
+      "A logikai lekérdezési terv kiválasztását és a fizikai terv kiválasztását.",
+      "Az elemzést és a táblák létrehozását.",
+      "A jogosultságok kiosztását és a rekordok beszúrását.",
+      "Az adatbázis mentését és visszaállítását."
+    ],
+    "helyes_valasz": "A logikai lekérdezési terv kiválasztását és a fizikai terv kiválasztását.",
+    "magyarazat": "A lekérdezés-optimalizálás a logikai terv algebrai átírásából és a fizikai végrehajtási terv költségalapú kiválasztásából áll."
+  },
+  {
+    "id": 24,
+    "fejezet": "05_Normálformák_és_Lekérdezések",
+    "kerdes": "Mi a lekérdezés-optimalizálás elsődleges célfüggvénye?",
+    "opciok": [
+      "A lekérdezés válaszidejének (I/O, CPU és memóriahasználat) minimalizálása.",
+      "A tábla oszlopai számának maximalizálása.",
+      "A hálózati kábelek sávszélességének csökkentése.",
+      "A lemezen tárolt fájlok számának növelése."
+    ],
+    "helyes_valasz": "A lekérdezés válaszidejének (I/O, CPU és memóriahasználat) minimalizálása.",
+    "magyarazat": "Az optimalizáló célja a legkisebb erőforrás-igényű és leggyorsabb válaszidőt nyújtó fizikai terv megtalálása."
+  },
+  {
+    "id": 25,
+    "fejezet": "05_Normálformák_és_Lekérdezések",
+    "kerdes": "Mi a fa adatszerkezet definíciója az informatikában?",
+    "opciok": [
+      "Olyan irányított gráf, amely körmentes és összefüggő.",
+      "Minden olyan gráf, amelyben legalább egy kör található.",
+      "Tetszőleges rendezetlen elemek lineáris láncolata.",
+      "Olyan mátrix, amelynek átlójában csak nullák állnak."
+    ],
+    "helyes_valasz": "Olyan irányított gráf, amely körmentes és összefüggő.",
+    "magyarazat": "A fa egy összefüggő, körmentes irányított gráf, ahol a gyökérből minden csúcshoz pontosan egy út vezet."
+  },
+  {
+    "id": 26,
+    "fejezet": "05_Normálformák_és_Lekérdezések",
+    "kerdes": "Mi a bináris fa legfőbb jellemzője?",
+    "opciok": [
+      "A csúcsoknak maximum két gyermek elemük lehet.",
+      "Minden csúcsnak pontosan három gyermek eleme van.",
+      "A fa magassága nem haladhatja meg a két szintet.",
+      "A fa levelein csak páros számok állhatnak."
+    ],
+    "helyes_valasz": "A csúcsoknak maximum két gyermek elemük lehet.",
+    "magyarazat": "A bináris fában minden belső csomópontnak legfeljebb 2 rákövetkezője (bal és jobb gyermek) lehet."
+  },
+  {
+    "id": 27,
+    "fejezet": "05_Normálformák_és_Lekérdezések",
+    "kerdes": "Mit ábrázolnak a kifejezésfa levelei és csomópontjai lekérdezések esetén?",
+    "opciok": [
+      "A leveleken a relációk nevei állnak, a csomópontokon pedig a relációs operátorok (műveletek).",
+      "A leveleken a műveletek állnak, a csomópontokon a felhasználók nevei.",
+      "A leveleken az indexek vannak, a csomópontokon a lemezszektorok.",
+      "A leveleken az SQL kulcsszavak, a csomópontokon a táblák sorai állnak."
+    ],
+    "helyes_valasz": "A leveleken a relációk nevei állnak, a csomópontokon pedig a relációs operátorok (műveletek).",
+    "magyarazat": "A lekérdezési kifejezésfa alján (levelein) az adatbázis-táblák találhatók, a belső csomópontok pedig a rajtuk végrehajtott relációs műveleteket képviselik."
+  },
+  {
+    "id": 28,
+    "fejezet": "05_Normálformák_és_Lekérdezések",
+    "kerdes": "Milyen sorrendben épül fel a kezdeti logikai lekérdezési terv kifejezésfája egy SQL lekérdezésből?",
+    "opciok": [
+      "1. FROM utáni relációk (Descartes-szorzat), 2. WHERE záradék (szelekció), 3. ORDER BY (rendezés), 4. SELECT záradék (projekció).",
+      "1. SELECT, 2. WHERE, 3. FROM, 4. ORDER BY.",
+      "1. ORDER BY, 2. SELECT, 3. WHERE, 4. FROM.",
+      "1. WHERE, 2. ORDER BY, 3. SELECT, 4. FROM."
+    ],
+    "helyes_valasz": "1. FROM utáni relációk (Descartes-szorzat), 2. WHERE záradék (szelekció), 3. ORDER BY (rendezés), 4. SELECT záradék (projekció).",
+    "magyarazat": "A kifejezésfa aljára a táblák szorzata kerül, erre épül a sorszűrés (szelekció), a rendezés, és a legtetejére az oszlopválasztás (projekció)."
+  },
+  {
+    "id": 29,
+    "fejezet": "05_Normálformák_és_Lekérdezések",
+    "kerdes": "Mikor nevezünk két relációalgebrai kifejezést ekvivalensnek?",
+    "opciok": [
+      "Ha ugyanazokon a relációkon kiértékelve pontosan ugyanazt az eredményt adják.",
+      "Ha a leíró kódjuk karakterhossza megegyezik.",
+      "Ha ugyanannyi táblát tartalmaz a FROM záradékuk.",
+      "Ha mindkettő tartalmaz ORDER BY záradékot."
+    ],
+    "helyes_valasz": "Ha ugyanazokon a relációkon kiértékelve pontosan ugyanazt az eredményt adják.",
+    "magyarazat": "Két kifejezés ekvivalens, ha tetszőleges érvényes bemeneti adatbázis esetén azonos eredményrelációt állítanak elő."
+  },
+  {
+    "id": 30,
+    "fejezet": "05_Normálformák_és_Lekérdezések",
+    "kerdes": "Mely relációs algebrai operátorok egyszerre kommutatívak és asszociatívak?",
+    "opciok": [
+      "Descartes-szorzat (×), Illeszkedés (⋈), Unió (∪), Metszet (∩)",
+      "Projekció (π), Szelekció (σ), Különbség (\\)",
+      "Rendezés (τ), Csoportosítás (γ), Projekció (π)",
+      "Különbség (\\), Projekció (π), Szelekció (σ)"
+    ],
+    "helyes_valasz": "Descartes-szorzat (×), Illeszkedés (⋈), Unió (∪), Metszet (∩)",
+    "magyarazat": "A szorzat, az illesztés, az unió és a metszet felcserélhető (kommutatív) és tetszőlegesen csoportosítható (asszociatív)."
+  },
+  {
+    "id": 31,
+    "fejezet": "05_Normálformák_és_Lekérdezések",
+    "kerdes": "Miért törekszik a lekérdezés-optimalizáló a kiválasztások (szelekciók) áttolására a kifejezésfa aljára?",
+    "opciok": [
+      "Mert a korai kiválasztások lényegesen csökkentik a relációk méretét (a sorok számát), felgyorsítva a későbbi műveleteket.",
+      "Mert a kifejezésfa alján lévő műveleteket nem kell végrehajtani.",
+      "Mert a szelekciók a fa alján automatikusan indexszé alakulnak.",
+      "Mert az SQL szabvány előírja a WHERE feltételek törlését."
+    ],
+    "helyes_valasz": "Mert a korai kiválasztások lényegesen csökkentik a relációk méretét (a sorok számát), felgyorsítva a későbbi műveleteket.",
+    "magyarazat": "A sorszűrés korai elvégzésével a közbenső szorzatok és illesztések lényegesen kisebb adathalmazokon futnak le (Pushing selections down)."
+  },
+  {
+    "id": 32,
+    "fejezet": "05_Normálformák_és_Lekérdezések",
+    "kerdes": "Hogyan kell a kiválasztást (szelekciót) áttolni az Egyesítés (Unió: `∪`) műveleten?",
+    "opciok": [
+      "A kiválasztást kötelezően a fa mindkét ágán (mindkét argumentumra) alkalmazni kell: σF(R ∪ S) = σF(R) ∪ σF(S).",
+      "A kiválasztást elegendő csak az első táblára alkalmazni.",
+      "Az unió műveleten a kiválasztást egyáltalán nem lehet áttolni.",
+      "A kiválasztást fel kell cserélni a projekcióval."
+    ],
+    "helyes_valasz": "A kiválasztást kötelezően a fa mindkét ágán (mindkét argumentumra) alkalmazni kell: σF(R ∪ S) = σF(R) ∪ σF(S).",
+    "magyarazat": "Unió esetén az eredmény pontos megőrzéséhez mindkét egyesítendő reláció sorait külön-külön le kell szűrni."
+  },
+  {
+    "id": 33,
+    "fejezet": "05_Normálformák_és_Lekérdezések",
+    "kerdes": "Hogyan alkalmazható a kiválasztás (szelekció) a Különbség (`\\`) művelet esetén?",
+    "opciok": [
+      "A kiválasztást az első argumentumra kötelező alkalmazni, a másodikra pedig opcionális: σF(R \\ S) = σF(R) \\ S vagy σF(R) \\ σF(S).",
+      "A kiválasztást mindkét ágon kötelező elhagyni.",
+      "A különbség művelet átalakul Descartes-szorzattá.",
+      "A kiválasztást csak a második argumentumra szabad rátolni."
+    ],
+    "helyes_valasz": "A kiválasztást az első argumentumra kötelező alkalmazni, a másodikra pedig opcionális: σF(R \\ S) = σF(R) \\ S vagy σF(R) \\ σF(S).",
+    "magyarazat": "Különbség képzésekor az első tábla szűrése elengedhetetlen, a második tábla szűrése pedig tovább csökkentheti a levonandó sorok számát."
+  },
+  {
+    "id": 34,
+    "fejezet": "05_Normálformák_és_Lekérdezések",
+    "kerdes": "Milyen szabály érvényes a kiválasztásra a Descartes-szorzat (×), az Illeszkedés (⋈) és a Metszet (∩) esetén?",
+    "opciok": [
+      "Elegendő a kiválasztást az egyik (releváns) argumentumra alkalmazni: σF(R × S) = σF(R) × S.",
+      "Kötelező a kiválasztást mindkét argumentumra párhuzamosan rátolni.",
+      "A kiválasztás törlődik a kifejezésfából.",
+      "A műveleteket át kell nevezni projekcióra."
+    ],
+    "helyes_valasz": "Elegendő a kiválasztást az egyik (releváns) argumentumra alkalmazni: σF(R × S) = σF(R) × S.",
+    "magyarazat": "Ha a szűrőfeltétel csak az R tábla oszlopait érinti, elegendő a szelekciót kizárólag az R ágára levinni a szorzat vagy illesztés előtt."
+  },
+  {
+    "id": 35,
+    "fejezet": "05_Normálformák_és_Lekérdezések",
+    "kerdes": "Mi a relációalgebrai operátorok szabványos precedencia-sorrendje?",
+    "opciok": [
+      "1. projekció (SELECT) -> 2. szorzat (FROM) -> 3. szelekció (WHERE) -> 4. illesztés (JOIN) -> 5. unió/metszet/különbség -> 6. DISTINCT -> 7. GROUP BY -> 8. ORDER BY",
+      "1. ORDER BY -> 2. GROUP BY -> 3. DISTINCT -> 4. SELECT -> 5. WHERE",
+      "1. WHERE -> 2. FROM -> 3. SELECT -> 4. JOIN -> 5. GROUP BY",
+      "Minden relációalgebrai operátor precedenciája teljesen egyenlő."
+    ],
+    "helyes_valasz": "1. projekció (SELECT) -> 2. szorzat (FROM) -> 3. szelekció (WHERE) -> 4. illesztés (JOIN) -> 5. unió/metszet/különbség -> 6. DISTINCT -> 7. GROUP BY -> 8. ORDER BY",
+    "magyarazat": "A relációs algebrai operátorok szigorú kiértékelési precedenciával rendelkeznek a kifejezések egyértelműségéhez."
+  },
+  {
+    "id": 36,
+    "fejezet": "05_Normálformák_és_Lekérdezések",
+    "kerdes": "Miben különböznek a fizikai lekérdezésterv-operátorok a logikai operátoroktól?",
+    "opciok": [
+      "Olyan kiegészítő lépéseket és konkrét algoritmusokat reprezentálnak (pl. tábla beolvasása memóriába), amelyek közvetlenül nem kapcsolhatók relációalgebrai műveletekhez.",
+      "Kizárólag a hálózati kommunikációt vezérlik.",
+      "Kizárólag a felhasználói felületen jelenítenek meg adatokat.",
+      "A fizikai operátorok és a logikai operátorok teljesen azonosak."
+    ],
+    "helyes_valasz": "Olyan kiegészítő lépéseket és konkrét algoritmusokat reprezentálnak (pl. tábla beolvasása memóriába), amelyek közvetlenül nem kapcsolhatók relációalgebrai műveletekhez.",
+    "magyarazat": "A fizikai operátorok alacsony szintű algoritmusok (pl. Table Scan, Index Scan, Nested Loops Join), amelyek a lemezes I/O-t és memóriakezelést végzik."
+  },
+  {
+    "id": 37,
+    "fejezet": "05_Normálformák_és_Lekérdezések",
+    "kerdes": "Hogyan működik a tábla-alapú átvizsgálás (Table scan) fizikai operátor?",
+    "opciok": [
+      "Az R reláció sorait blokkonként tárolja, majd a blokkokat egymás után beolvassa a másodlagos memóriából (háttértárról).",
+      "Kizárólag a memóriában lévő indexeket olvassa be.",
+      "Véletlenszerűen kiválaszt 10 sort a táblából.",
+      "Törli a tábla összes adatblokkját a lemezről."
+    ],
+    "helyes_valasz": "Az R reláció sorait blokkonként tárolja, majd a blokkokat egymás után beolvassa a másodlagos memóriából (háttértárról).",
+    "magyarazat": "A Table Scan során a rendszer a tábla összes lemezblokkját sorban beolvassa a memóriába."
+  },
+  {
+    "id": 38,
+    "fejezet": "05_Normálformák_és_Lekérdezések",
+    "kerdes": "Mikor használható az index-alapú átvizsgálás (Index scan) fizikai operátor?",
+    "opciok": [
+      "Ha létezik egy index az R reláció valamelyik attribútumára, amellyel az R sorai célzottan vagy intervallumosan beolvashatók.",
+      "Csak ha a tábla teljesen üres.",
+      "Ha az adatbázis-kezelőben kikapcsolták az I/O műveleteket.",
+      "Ha a táblának nincs sem elsődleges, sem másodlagos kulcsa."
+    ],
+    "helyes_valasz": "Ha létezik egy index az R reláció valamelyik attribútumára, amellyel az R sorai célzottan vagy intervallumosan beolvashatók.",
+    "magyarazat": "Az Index Scan az indexstruktúrát bejárva csak a keresési feltételnek megfelelő rekordok lemezblokkjait olvassa be."
+  },
+  {
+    "id": 39,
+    "fejezet": "05_Normálformák_és_Lekérdezések",
+    "kerdes": "Milyen esetekben van szükség a rendezéses átvizsgálás (Sort scan) fizikai operátorra?",
+    "opciok": [
+      "Ha a lekérdezés ORDER BY záradékot tartalmaz, vagy ha egy relációs algebrai algoritmus megköveteli a rendezett bemenetet.",
+      "Ha a táblából törölni szeretnénk a duplikált oszlopokat.",
+      "Ha az adatbázist biztonsági mentési állományba írjuk ki.",
+      "Ha a felhasználó nem adott meg SELECT mezőlistát."
+    ],
+    "helyes_valasz": "Ha a lekérdezés ORDER BY záradékot tartalmaz, vagy ha egy relációs algebrai algoritmus megköveteli a rendezett bemenetet.",
+    "magyarazat": "Rendezésre a kimeneti sorszabályozás (ORDER BY) vagy az összefésüléses illesztési algoritmusok (Merge Join) előfeltételeként van szükség."
+  },
+  {
+    "id": 40,
+    "fejezet": "05_Normálformák_és_Lekérdezések",
+    "kerdes": "Miért a lemez I/O-műveletek számát használjuk a fizikai operátorok költségbecslésének alapjául?",
+    "opciok": [
+      "Mert a lemezről történő beolvasás nagyságrendekkel lassabb, mint bármilyen művelet elvégzése a memóriában.",
+      "Mert a memóriaműveletek költségét az operációs rendszer elrejti.",
+      "Mert a lemez I/O műveletek száma mindig nulla.",
+      "Mert a CPU órajele nem mérhető az adatbázis-kezelőben."
+    ],
+    "helyes_valasz": "Mert a lemezről történő beolvasás nagyságrendekkel lassabb, mint bármilyen művelet elvégzése a memóriában.",
+    "magyarazat": "A másodlagos memóriás (lemez) olvasás/írás ideje dominálja a végrehajtást, ezért az I/O blokkműveletek száma az elsődleges költségmutató."
+  },
+  {
+    "id": 41,
+    "fejezet": "05_Normálformák_és_Lekérdezések",
+    "kerdes": "Mi a csővezetékek (Pipelining) módszer lényege a fizikai operátorok végrehajtásakor?",
+    "opciok": [
+      "Az operátor eredménye a memóriában épül fel és ott adódik tovább a következő operátornak, megspórolva a lemezre írás és visszaolvasás költségét.",
+      "A lekérdezés eredményét hálózati csővezetéken keresztül küldjük át egy másik szerverre.",
+      "A lemezen lévő blokkokat tömörítve írjuk ki a háttértárra.",
+      "Minden részeredményt automatikusan lementünk egy ideiglenes lemeztáblába."
+    ],
+    "helyes_valasz": "Az operátor eredménye a memóriában épül fel és ott adódik tovább a következő operátornak, megspórolva a lemezre írás és visszaolvasás költségét.",
+    "magyarazat": "A csővezeték technika kiküszöböli az átmeneti lemezes I/O-t azáltal, hogy a közbenső adatfolyamot közvetlenül a memóriapuffereken keresztül adja át."
+  },
+  {
+    "id": 42,
+    "fejezet": "05_Normálformák_és_Lekérdezések",
+    "kerdes": "Milyen paramétereket használ a lekérdezés-optimalizáló a fizikai operátorok költségbecslésére?",
+    "opciok": [
+      "M (memóriapufferek száma), B(R) (blokkok száma), T(R) (sorok száma), V(R,A) (különböző értékek száma az A oszlopban).",
+      "IP cím, MAC cím, Portszám, Protokoll verzió.",
+      "Fájlnév, Kiterjesztés, Létrehozás dátuma, Fájltulajdonos.",
+      "Képernyő felbontás, Betűtípus, Színmélység."
+    ],
+    "helyes_valasz": "M (memóriapufferek száma), B(R) (blokkok száma), T(R) (sorok száma), V(R,A) (különböző értékek száma az A oszlopban).",
+    "magyarazat": "Az adatbázis-kezelő statisztikai katalógusa az adathalmazok méretére [B(R), T(R)], értékoszlására [V(R,A)] és a memóriára (M) támaszkodik."
+  },
+  {
+    "id": 43,
+    "fejezet": "05_Normálformák_és_Lekérdezések",
+    "kerdes": "Miért nyújtanak jelentős teljesítményelőnyt az indexek a fizikai táblaátvizsgálások során?",
+    "opciok": [
+      "Mert az indexrekordok lényegesen kisebbek, kulcs szerint rendezettek, és a leggyakrabban használt blokkjaik a memóriában tarthatók.",
+      "Mert az indexek teljesen kiküszöbölik az SQL lekérdezések használatát.",
+      "Mert az indexek automatikusan megduplázzák a lemez fizikai kapacitását.",
+      "Mert az indexek törlik a SELECT utasításból a WHERE záradékot."
+    ],
+    "helyes_valasz": "Mert az indexrekordok lényegesen kisebbek, kulcs szerint rendezettek, és a leggyakrabban használt blokkjaik a memóriában tarthatók.",
+    "magyarazat": "A tömör, rendezett indexblokkok memóriában tartásával a keresési és illesztési műveletek lemezes I/O igénye drasztikusan lecsökken."
+  }
+]

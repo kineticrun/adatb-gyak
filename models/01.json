@@ -1,0 +1,106 @@
+[
+  {
+    "id": 1,
+    "fejezet": "01_Bevezetés",
+    "kerdes": "Mi az adatbázis-kezelő rendszerek (DBMS) elsődleges feladata az adatbázis-tervezés és -tárolás során?",
+    "opciok": [
+      "Az adatok strukturált, biztonságos tárolása, kezelése és a hatékony lekérdezési lehetőségek biztosítása.",
+      "Kizárólag a hálózati kommunikációs protokollok alacsony szintű vezérlése.",
+      "Operációs rendszerek rendszermagjának dinamikus lefordítása és futtatása.",
+      "Fizikai nyomtatósorok és perifériák kizárólagos felügyelete."
+    ],
+    "helyes_valasz": "Az adatok strukturált, biztonságos tárolása, kezelése és a hatékony lekérdezési lehetőségek biztosítása.",
+    "magyarazat": "Az adatbázis-kezelő szoftverek célja az adatok logikai és fizikai szervezése, tárolása, módosítása és a konzisztens hozzáférés garantálása."
+  },
+  {
+    "id": 2,
+    "fejezet": "01_Bevezetés",
+    "kerdes": "Milyen szerepet tölt be a Microsoft SQL Server az adatbázis-kezelési architektúrában?",
+    "opciok": [
+      "Kapcsolati (relációs) adatbázis-kezelő kiszolgálóként (DBMS motor) működik.",
+      "Kizárólag grafikus kiadványszerkesztő és képszerkesztő program.",
+      "Statikus weboldalak megjelenítésére szolgáló webszerver.",
+      "Hálózati tűzfal és csomagszűrő szoftver."
+    ],
+    "helyes_valasz": "Kapcsolati (relációs) adatbázis-kezelő kiszolgálóként (DBMS motor) működik.",
+    "magyarazat": "A Microsoft SQL Server egy vállalati szintű relációs adatbázis-kezelő rendszer, amely az adatok tárolásáért és a lekérdezések feldolgozásáért felel."
+  },
+  {
+    "id": 3,
+    "fejezet": "01_Bevezetés",
+    "kerdes": "Mi az SQL Server Management Studio (SSMS) feladata?",
+    "opciok": [
+      "Integrált fejlesztői és adminisztrációs grafikus környezet az SQL Server adatbázisok kezeléséhez.",
+      "Hardveres meghajtóprogramok (driverek) automatikus frissítése.",
+      "PDF dokumentumok szerkesztésére és átalakítására szolgáló célszoftver.",
+      "Az operációs rendszer fájlrendszerének töredezettségmentesítője."
+    ],
+    "helyes_valasz": "Integrált fejlesztői és adminisztrációs grafikus környezet az SQL Server adatbázisok kezeléséhez.",
+    "magyarazat": "Az SSMS a Microsoft hivatalos grafikus felülete (GUI), amellyel a felhasználók és adatbázis-adminisztrátorok lekérdezéseket írhatnak, valamint kezelhetik az adatbázis-objektumokat."
+  },
+  {
+    "id": 4,
+    "fejezet": "01_Bevezetés",
+    "kerdes": "Milyen célt szolgál az adatbázis-kezelésben az `.bak` kiterjesztésű állomány (például az AdventureWorks2019.bak)?",
+    "opciok": [
+      "Adatbázis biztonsági mentés (backup) fájl, amelyből az adatbázis szerkezete és adatai visszaállíthatók.",
+      "Futtatható bináris telepítőcsomag az adatbázis-szerver elindításához.",
+      "Vektoros grafikai tervrajzokat tartalmazó képi állomány.",
+      "Tömörített forráskód-archívum C++ projektekhez."
+    ],
+    "helyes_valasz": "Adatbázis biztonsági mentés (backup) fájl, amelyből az adatbázis szerkezete és adatai visszaállíthatók.",
+    "magyarazat": "A `.bak` állományok a Microsoft SQL Server adatbázisainak mentései, amelyeket visszaállítási (RESTORE) művelettel lehet betölteni a szerverre."
+  },
+  {
+    "id": 5,
+    "fejezet": "01_Bevezetés",
+    "kerdes": "Mi a fogalmi adatmodellezés alapvető célja az adatbázis-tervezési folyamatban?",
+    "opciok": [
+      "A valóság elvont, szoftverfüggetlen leírása az egyedek és kapcsolataik meghatározásával.",
+      "A háttértároló szektorainak fizikai sorszámozása és törlése.",
+      "SQL utasítások szintaktikai elemzése és gépi kódra fordítása.",
+      "A hálózati sávszélesség korlátozása a felhasználók között."
+    ],
+    "helyes_valasz": "A valóság elvont, szoftverfüggetlen leírása az egyedek és kapcsolataik meghatározásával.",
+    "magyarazat": "A fogalmi adatmodellezés a tervezés első szakasza, ahol a megvalósítandó rendszer üzleti fogalmait és azok viszonyait rögzítik megvalósítástól független módon."
+  },
+  {
+    "id": 6,
+    "fejezet": "01_Bevezetés",
+    "kerdes": "Miben különbözik a helyi (on-premise) Microsoft SQL Server a Microsoft SQL Azure platformtól?",
+    "opciok": [
+      "Az SQL Azure felhőalapú adatbázis-szolgáltatás (PaaS/SaaS), míg a hagyományos SQL Server helyi vagy dedikált infrastruktúrán fut.",
+      "Az SQL Azure nem támogatja a relációs adatmodellt és az SQL nyelvet.",
+      "A helyi SQL Server kizárólag mobiltelefonokon használható.",
+      "Nincs köztük semmilyen különbség, pontosan ugyanazt a licencelési és működési modellt követik."
+    ],
+    "helyes_valasz": "Az SQL Azure felhőalapú adatbázis-szolgáltatás (PaaS/SaaS), míg a hagyományos SQL Server helyi vagy dedikált infrastruktúrán fut.",
+    "magyarazat": "A felhőalapú SQL Azure skálázható adatbázis-szolgáltatásként működik a Microsoft Azure infrastruktúrájában, elfedve a fizikai szerverüzemeltetést."
+  },
+  {
+    "id": 7,
+    "fejezet": "01_Bevezetés",
+    "kerdes": "Miért elengedhetetlen az adattípusok pontos megadása az adatbázis-táblák oszlopainak definiálásakor?",
+    "opciok": [
+      "Biztosítja a tárolt értékek integritását, helyfoglalási hatékonyságát és a rájuk alkalmazható műveletek érvényességét.",
+      "Kizárólag a tábla háttérszínének beállítását határozza meg.",
+      "Megakadályozza az adatbázis-szerverhez való hálózati csatlakozást.",
+      "Szükségtelenné teszi az elsődleges kulcsok használatát."
+    ],
+    "helyes_valasz": "Biztosítja a tárolt értékek integritását, helyfoglalási hatékonyságát és a rájuk alkalmazható műveletek érvényességét.",
+    "magyarazat": "Az adattípus határozza meg, hogy az adott mező milyen értékkészletet vehet fel, mennyi memóriát/tárhelyet igényel, és milyen szintaktikai ellenőrzések érvényesülnek."
+  },
+  {
+    "id": 8,
+    "fejezet": "01_Bevezetés",
+    "kerdes": "Milyen szerepet töltenek be az `.sql` kiterjesztésű fájlok az adatbázis-kezelésben?",
+    "opciok": [
+      "Strukturált lekérdező nyelven (SQL) írt adatdefiníciós (DDL) és adatkezelési (DML) parancsfájlok.",
+      "Operációs rendszerek automatikus indítófájljai (boot sector).",
+      "Kompilált bináris állományok adatbázis-indexek tárolására.",
+      "Grafikus ikongyűjtemények az adatbázis-kezelő felületéhez."
+    ],
+    "helyes_valasz": "Strukturált lekérdező nyelven (SQL) írt adatdefiníciós (DDL) és adatkezelési (DML) parancsfájlok.",
+    "magyarazat": "Az `.sql` fájlok olyan szöveges szkriptek, amelyek adatbázis-objektumok létrehozására, módosítására, törlésére és adatok lekérdezésére szolgáló SQL utasításokat tartalmaznak."
+  }
+]

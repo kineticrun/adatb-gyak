@@ -1,0 +1,457 @@
+[
+  {
+    "id": 1,
+    "fejezet": "02_Adatbázis-kezelés_alapjai",
+    "kerdes": "Mi az adatbázis pontos definíciója az adatbázis-kezelés alapjaiban?",
+    "opciok": [
+      "Szükségtelen redundancia nélkül együtt tárolt, egymással kapcsolatban álló adatok összessége, ahol az adattárolás független a felhasználói programoktól.",
+      "Tetszőleges szerkezetű, elszigetelt állományok halmaza, amelyeket kizárólag egyetlen célprogram képes olvasni.",
+      "Kizárólag memóriában tárolt, ideiglenes adatstruktúra, amely a rendszer leállításakor törlődik.",
+      "Operációs rendszerek fizikai lemezblokkjainak tömörített biztonsági mentése."
+    ],
+    "helyes_valasz": "Szükségtelen redundancia nélkül együtt tárolt, egymással kapcsolatban álló adatok összessége, ahol az adattárolás független a felhasználói programoktól.",
+    "magyarazat": "Az adatbázis kulcstulajdonsága a redundanciamentesség, az adatok közötti logikai kapcsolatok megőrzése, valamint a programfüggetlenség."
+  },
+  {
+    "id": 2,
+    "fejezet": "02_Adatbázis-kezelés_alapjai",
+    "kerdes": "Milyen hátrányt jelent az adatok elszigetelt, strukturálatlan tárolása (például egyetlen nagy munkalapon)?",
+    "opciok": [
+      "Felesleges adatismétlődést (redundanciát) okoz, és nem biztosítja az adattípusok konzisztenciáját, biztonságát.",
+      "Automatikusa eltávolítja a duplikált rekordokat.",
+      "Nem teszi lehetővé a számítógépes fájlok elmentését a háttértárra.",
+      "Kizárólag hálózati elérés esetén lassítja a lekérdezéseket."
+    ],
+    "helyes_valasz": "Felesleges adatismétlődést (redundanciát) okoz, és nem biztosítja az adattípusok konzisztenciáját, biztonságát.",
+    "magyarazat": "A nem adatbázisalapú tárolás során az adatok ismétlődnek, nehezen kereshetők, sérülékenyek és hiányzik a konzisztencia-ellenőrzés."
+  },
+  {
+    "id": 3,
+    "fejezet": "02_Adatbázis-kezelés_alapjai",
+    "kerdes": "Mit jelent a DBMS (Database Management System) kifejezés?",
+    "opciok": [
+      "Az adatbázisokat kezelő, tároló, módosító és biztonságos hozzáférést biztosító szoftverrendszert.",
+      "A háttértárak fizikai sorszámozásáért felelős hardveres vezérlőegységet.",
+      "Egy speciális hálózati kommunikációs protokollt.",
+      "Az operációs rendszer grafikus felhasználói felületét."
+    ],
+    "helyes_valasz": "Az adatbázisokat kezelő, tároló, módosító és biztonságos hozzáférést biztosító szoftverrendszert.",
+    "magyarazat": "A DBMS az a szoftverréteg, amely az adatbázis létrehozásáért, karbantartásáért és az adatokhoz való hozzáférés szabályozásáért felel."
+  },
+  {
+    "id": 4,
+    "fejezet": "02_Adatbázis-kezelés_alapjai",
+    "kerdes": "Milyen elvárás fogalmazódik meg az adatbázis-kezelő rendszerekkel szemben az adatok egyidejű elérése (sharing) terén?",
+    "opciok": [
+      "Egyidejűleg több felhasználó is biztonságosan elérhesse és módosíthassa ugyanazt az adatbázist.",
+      "A rendszer egyszerre szigorúan csak egyetlen felhasználó kérését szolgálhatja ki.",
+      "Az egyidejű hozzáféréseket az adatbázis-kezelő automatikusan törölje.",
+      "Minden felhasználó külön fizikai másolatot kapjon az adatbázisról."
+    ],
+    "helyes_valasz": "Egyidejűleg több felhasználó is biztonságosan elérhesse és módosíthassa ugyanazt az adatbázist.",
+    "magyarazat": "A többes hozzáférés biztosítása alapvető elvárás, amelyet a DBMS tranzakció- és zároláskezelési mechanizmusokkal garantál."
+  },
+  {
+    "id": 5,
+    "fejezet": "02_Adatbázis-kezelés_alapjai",
+    "kerdes": "Milyen rétegekből áll a klasszikus többrétegű adattárolási architektúra?",
+    "opciok": [
+      "Felhasználói felület, Üzleti logika, Adatelérési réteg, Adatbázis.",
+      "Hardware réteg, Operációs rendszer, Hálózati kártya, Monitor.",
+      "Fájlrendszer, Webböngésző, Nyomtató-illesztő, Adatbázis.",
+      "Bemeneti egység, Központi feldolgozó egység, Memória, Kimeneti egység."
+    ],
+    "helyes_valasz": "Felhasználói felület, Üzleti logika, Adatelérési réteg, Adatbázis.",
+    "magyarazat": "A többrétegű architektúra elválasztja a megjelenítést, az üzleti szabályokat, az adatelérést és a tényleges adatbázis-tárolást."
+  },
+  {
+    "id": 6,
+    "fejezet": "02_Adatbázis-kezelés_alapjai",
+    "kerdes": "Miben tér el az objektum-relációs adatmodell a hagyományos relációs modelltől?",
+    "opciok": [
+      "Objektumközpontú elemekkel (osztályok, öröklés, egységbezárás) és összetett adattípusokkal bővíti ki a relációs modellt.",
+      "Nem használ táblázatokat és megszünteti az elsődleges kulcsok szerepét.",
+      "Kizárólag szöveges dokumentumok tárolására alkalmas.",
+      "Kizárólag statikus, nem módosítható adatszerkezeteket támogat."
+    ],
+    "helyes_valasz": "Objektumközpontú elemekkel (osztályok, öröklés, egységbezárás) és összetett adattípusokkal bővíti ki a relációs modellt.",
+    "magyarazat": "Az objektum-relációs modell egyesíti a relációs táblázatokat az objektumorientált programozás összetett típusaival és öröklési képességeivel."
+  },
+  {
+    "id": 7,
+    "fejezet": "02_Adatbázis-kezelés_alapjai",
+    "kerdes": "Mi az egyed (entitás) fogalma a fogalmi adatmodellezésben?",
+    "opciok": [
+      "A rendszer szempontjából jelentős objektum, amiről információt kell tárolni, és amely minden más dologtól megkülönböztethető.",
+      "Egy tábla egyetlen oszlopának adattípusa.",
+      "A lekérdezések eredményét tároló ideiglenes puffermemória.",
+      "Az adatbázis-szerver fizikai IP-címe."
+    ],
+    "helyes_valasz": "A rendszer szempontjából jelentős objektum, amiről információt kell tárolni, és amely minden más dologtól megkülönböztethető.",
+    "magyarazat": "Az entitás a valóság egy elhatárolható, önálló létezője (pl. Személy, Autó), amelyről az adatbázisban adatokat tartunk nyilván."
+  },
+  {
+    "id": 8,
+    "fejezet": "02_Adatbázis-kezelés_alapjai",
+    "kerdes": "Milyen elnevezési szabályok ajánlottak az egyedek (entitások) és az attribútumok esetén?",
+    "opciok": [
+      "Az egyed nevét ékezet nélkül, nagybetűvel, egyes számú főnévként; az attribútum nevét kisbetűvel, röviden, egyes számú főnévként írjuk.",
+      "Az egyed nevét kisbetűvel, többes számú főnévként; az attribútumot csupa számjeggyel kell megadni.",
+      "Mindkét elnevezést kötelező zárójelben, speciális karakterekkel kezdeni.",
+      "Az attribútum neve megegyezhet a tábla összes többi mezőjének nevével."
+    ],
+    "helyes_valasz": "Az egyed nevét ékezet nélkül, nagybetűvel, egyes számú főnévként; az attribútum nevét kisbetűvel, röviden, egyes számú főnévként írjuk.",
+    "magyarazat": "A konvenció szerint az egyednév (pl. SZEMELY) nagybetűs egyes számú főnév, az attribútumnév (pl. nev, szdat) pedig kisbetűs."
+  },
+  {
+    "id": 9,
+    "fejezet": "02_Adatbázis-kezelés_alapjai",
+    "kerdes": "Melyek az egy-az-egyhez (1:1) kapcsolat jellemző alkalmazási okai?",
+    "opciok": [
+      "Nagy egyedhalmaz könnyebb kezelhetőségű részekre bontása, adatvédelmi elkülönítés, vagy ritkán előforduló adatok külön tárolása.",
+      "Több-a-többhöz kapcsolatok helyettesítése külső kulcsok használata nélkül.",
+      "Minden tábla kötelező méretcsökkentése legalább 50%-kal.",
+      "Az adatok automatikus törlése a szülőtáblából."
+    ],
+    "helyes_valasz": "Nagy egyedhalmaz könnyebb kezelhetőségű részekre bontása, adatvédelmi elkülönítés, vagy ritkán előforduló adatok külön tárolása.",
+    "magyarazat": "Az 1:1 kapcsolatot akkor használjuk, ha érzékeny adatokat szeparálnunk kell, vagy ha egy attribútumcsoport csak az egyedek kis részére érvényes."
+  },
+  {
+    "id": 10,
+    "fejezet": "02_Adatbázis-kezelés_alapjai",
+    "kerdes": "Hogyan oldható fel a több-a-többhöz (M:N) kapcsolat a relációs adatmodellben?",
+    "opciok": [
+      "Felbontható két darab egy-a-többhöz (1:N) kapcsolatra egy köztes kapcsolótábla beiktatásával.",
+      "A két tábla összes mezőjének egyetlen közös táblába történő összevonásával.",
+      "A szülőtábla törlésével és új nézettábla létrehozásával.",
+      "Az idegen kulcsok elhagyásával és egyedi indexek kikapcsolásával."
+    ],
+    "helyes_valasz": "Felbontható két darab egy-a-többhöz (1:N) kapcsolatra egy köztes kapcsolótábla beiktatásával.",
+    "magyarazat": "A relációs modell nem tud közvetlenül M:N kapcsolatot kezelni, ezért azt egy kapcsolótáblán keresztül két 1:N kapcsolatra bontjuk."
+  },
+  {
+    "id": 11,
+    "fejezet": "02_Adatbázis-kezelés_alapjai",
+    "kerdes": "Mi a származtatott adat (attribútum) lényege, és tároljuk-e fizikai szinten?",
+    "opciok": [
+      "Olyan érték, amely más attribútumokból kiszámítható (pl. kor a születési dátumból); fizikai szinten nem szükséges tárolni.",
+      "Olyan adat, amelyet a felhasználónak minden belépéskor kézzel kell frissítenie, és kötelezően lemezen tárolandó.",
+      "Egy olyan idegen kulcs, amely nem hivatkozhat semmilyen szülőtáblára.",
+      "Az adatbázis-szerver által automatikusan előállított hibaüzenet."
+    ],
+    "helyes_valasz": "Olyan érték, amely más attribútumokból kiszámítható (pl. kor a születési dátumból); fizikai szinten nem szükséges tárolni.",
+    "magyarazat": "A származtatott adatok mindig a pillanatnyi állapotból számíthatók ki, így a redundancia elkerülésére nem tároljuk őket fizikailag."
+  },
+  {
+    "id": 12,
+    "fejezet": "02_Adatbázis-kezelés_alapjai",
+    "kerdes": "Mi az adatséma feladata az adatbázis-objektumok között?",
+    "opciok": [
+      "Definiálja az adatbázis objektumainak leírását, és azt, hogy adott felhasználók milyen jogosultságokkal érhetik el azokat.",
+      "A háttértár fizikai szektorainak töredezettségmentesítését végzi.",
+      "Kizárólag a táblák háttérszínét és betűtípusát állítja be.",
+      "A hálózati adatátvitel sebességét korlátozza."
+    ],
+    "helyes_valasz": "Definiálja az adatbázis objektumainak leírását, és azt, hogy adott felhasználók milyen jogosultságokkal érhetik el azokat.",
+    "magyarazat": "Az adatséma a teljes vagy részadatbázis strukturális leírása, amelyhez hozzáférési és biztonsági szabályok kapcsolódnak."
+  },
+  {
+    "id": 13,
+    "fejezet": "02_Adatbázis-kezelés_alapjai",
+    "kerdes": "Mi az oszloptípus (Domain) szerepe az SQL-ben?",
+    "opciok": [
+      "Alap adattípusokra épülő saját adattípus, amelyhez alapértelmezett érték és ellenőrzési szabály (CHECK) is rendelhető.",
+      "Egy olyan tábla, amely kizárólag számszerű adatokat tartalmazhat.",
+      "A lemezblokkok méretének rögzítésére szolgáló rendszerváltozó.",
+      "A törölt rekordok helyreállítására szolgáló biztonsági mentés."
+    ],
+    "helyes_valasz": "Alap adattípusokra épülő saját adattípus, amelyhez alapértelmezett érték és ellenőrzési szabály (CHECK) is rendelhető.",
+    "magyarazat": "A Domain lehetővé teszi saját felhasználói típusok megadását, amelyek módosítása automatikusan átvezetődik a típust használó mezőkön."
+  },
+  {
+    "id": 14,
+    "fejezet": "02_Adatbázis-kezelés_alapjai",
+    "kerdes": "Hogyan gyorsítja meg az indextábla (INDEX) a lekérdezéseket?",
+    "opciok": [
+      "Az indexkulcsokat és a hozzájuk tartozó sorok fizikai címeit tárolja rendezett formában.",
+      "Tömöríti az adattáblát, így kevesebb helyet foglal a lemezen.",
+      "Törli a nem használt oszlopokat a lekérdezés futása közben.",
+      "Kicseréli a numerikus értékeket szöveges mezőkre."
+    ],
+    "helyes_valasz": "Az indexkulcsokat és a hozzájuk tartozó sorok fizikai címeit tárolja rendezett formában.",
+    "magyarazat": "Az indextábla a rendezett kulcs-fizikai cím párokkal elkerülhetővé teszi a teljes adattábla időigényes átvizsgálását (full table scan)."
+  },
+  {
+    "id": 15,
+    "fejezet": "02_Adatbázis-kezelés_alapjai",
+    "kerdes": "Mi a nézettábla (VIEW) és hogyan tárolódik az adatbázisban?",
+    "opciok": [
+      "Virtuális tábla, amely egy tárolt SELECT lekérdezés definíciója; önálló adatokat fizikailag nem tárol.",
+      "Egy fizikai adattábla, amely minden nap automatikusa másolódik.",
+      "Olyan indextábla, amely csak törölt sorok címeit tartalmazza.",
+      "Egy bináris futtatható állomány az adatbázis-szerveren."
+    ],
+    "helyes_valasz": "Virtuális tábla, amely egy tárolt SELECT lekérdezés definíciója; önálló adatokat fizikailag nem tárol.",
+    "magyarazat": "A nézettábla mögött nem áll külön adattárolás, a rendszer a hivatkozásakor futtatja le a tárolt SELECT lekérdezést."
+  },
+  {
+    "id": 16,
+    "fejezet": "02_Adatbázis-kezelés_alapjai",
+    "kerdes": "Milyen négy fő csoportra bonthatók az SQL nyelv elemei?",
+    "opciok": [
+      "DDL (Adatdefiníciós), DML (Adatkezelési), QL (Lekérdező) és DCL (Adatvezérlő).",
+      "HTML, CSS, JavaScript és Python.",
+      "CREATE, INSERT, UPDATE és DELETE.",
+      "HTTP, FTP, TCP és IP."
+    ],
+    "helyes_valasz": "DDL (Adatdefiníciós), DML (Adatkezelési), QL (Lekérdező) és DCL (Adatvezérlő).",
+    "magyarazat": "Az SQL nyelvi elemei DDL (szerkezet), DML (adatmanipuláció), QL (lekérdezés) és DCL (jogosultságkezelés) kategóriákba sorolhatók."
+  },
+  {
+    "id": 17,
+    "fejezet": "02_Adatbázis-kezelés_alapjai",
+    "kerdes": "Mely SQL utasítások tartoznak a DDL (Data Definition Language) csoportba?",
+    "opciok": [
+      "CREATE, ALTER, DROP.",
+      "INSERT, UPDATE, DELETE.",
+      "SELECT, GROUP BY, HAVING.",
+      "GRANT, REVOKE."
+    ],
+    "helyes_valasz": "CREATE, ALTER, DROP.",
+    "magyarazat": "A DDL utasítások az adatbázis-objektumok (táblák, indexek, nézetek) szerkezetének létrehozására, módosítására és törlésére szolgálnak."
+  },
+  {
+    "id": 18,
+    "fejezet": "02_Adatbázis-kezelés_alapjai",
+    "kerdes": "Mely SQL utasítások tartoznak a DML (Data Manipulation Language) csoportba?",
+    "opciok": [
+      "INSERT, UPDATE, DELETE.",
+      "CREATE, ALTER, DROP.",
+      "GRANT, REVOKE.",
+      "SELECT, WHERE, ORDER BY."
+    ],
+    "helyes_valasz": "INSERT, UPDATE, DELETE.",
+    "magyarazat": "A DML utasítások a táblákban lévő rekordok beszúrását, frissítését és törlését végzik."
+  },
+  {
+    "id": 19,
+    "fejezet": "02_Adatbázis-kezelés_alapjai",
+    "kerdes": "Milyen feladatot lát el az RDBMS tárkezelőjének fájlkezelő komponense?",
+    "opciok": [
+      "Nyilvántartja a fájlok lemezen való elhelyezkedését és beolvassa az állomány lemezblokjait (pl. 4, 8, 16 KB) a pufferkezelő kérésére.",
+      "Kizárólag a felhasználói jelszavak titkosításáért felel.",
+      "Lefordítja a magas szintű SQL kódokat gépi kóddá.",
+      "Megjeleníti a lekérdezések eredményét a képernyőn."
+    ],
+    "helyes_valasz": "Nyilvántartja a fájlok lemezen való elhelyezkedését és beolvassa az állomány lemezblokjait (pl. 4, 8, 16 KB) a pufferkezelő kérésére.",
+    "magyarazat": "A fájlkezelő feladata a fizikai lemezblokkok beolvasása és írása a memóriabeli pufferkezelővel együttműködve."
+  },
+  {
+    "id": 20,
+    "fejezet": "02_Adatbázis-kezelés_alapjai",
+    "kerdes": "Mit jelent az ACID tulajdonságok közül az Atomosság (Atomicity)?",
+    "opciok": [
+      "A tranzakció vagy teljes egészében végrehajtódik, vagy egyáltalán nem (minden vagy semmi elv).",
+      "Az adatbázis válaszigénye nem haladhatja meg az 1 milliszekundumot.",
+      "Minden adatot atomi fizikai szektorokra kell bontani a lemezen.",
+      "A tranzakciók eredménye automatikusan törlődik rendszerhiba esetén."
+    ],
+    "helyes_valasz": "A tranzakció vagy teljes egészében végrehajtódik, vagy egyáltalán nem (minden vagy semmi elv).",
+    "magyarazat": "Az atomosság garantálja, hogy ha a tranzakció bármely lépése meghiúsul, a teljes tranzakció visszagördül (rollback)."
+  },
+  {
+    "id": 21,
+    "fejezet": "02_Adatbázis-kezelés_alapjai",
+    "kerdes": "Mit ír elő az ACID tulajdonságok közül az Izoláció / Elkülönítés (Isolation)?",
+    "opciok": [
+      "Az egyidejűleg futó tranzakciók egymásra hatását el kell különíteni, mintha egymás után futnának.",
+      "Az adatbázist fizikailag le kell választani az internetről a tranzakció alatt.",
+      "Minden tranzakció külön adatbázis-fájlba írja az adatait.",
+      "A hibás tranzakciókat külön könyvtárba kell izolálni."
+    ],
+    "helyes_valasz": "Az egyidejűleg futó tranzakciók egymásra hatását el kell különíteni, mintha egymás után futnának.",
+    "magyarazat": "Az izoláció biztosítja, hogy a párhuzamosan futó tranzakciók ne lássák egymás részeredményeit és ne okozzanak adatütközést."
+  },
+  {
+    "id": 22,
+    "fejezet": "02_Adatbázis-kezelés_alapjai",
+    "kerdes": "Mit mond ki E. F. Codd 2. szabálya (Garantált lokalizálhatóság szabálya)?",
+    "opciok": [
+      "Minden egyes adatértékre logikailag a táblanév, az oszlopnév és az elsődleges kulcs értékének megadásával kell tudni hivatkozni.",
+      "Minden adatbázist legalább két fizikai szerveren kell elhelyezni.",
+      "Az adatok helyét kizárólag a lemez szektorszáma alapján szabad azonosítani.",
+      "A NULL értékeket tilos lekérdezni az adatbázisból."
+    ],
+    "helyes_valasz": "Minden egyes adatértékre logikailag a táblanév, az oszlopnév és az elsődleges kulcs értékének megadásával kell tudni hivatkozni.",
+    "magyarazat": "A 2. Codd-szabály rögzíti, hogy az elsődleges kulcs, a táblanév és az oszlopnév hármasa egyértelműen meghatároz minden adatot."
+  },
+  {
+    "id": 23,
+    "fejezet": "02_Adatbázis-kezelés_alapjai",
+    "kerdes": "Mit jelent a fizikai adatfüggetlenség Codd 8. szabálya szerint?",
+    "opciok": [
+      "Az alkalmazások működése független az adatok tényleges fizikai tárolási és adatelérési módjától.",
+      "A merevlemez cseréje esetén az adatbázis automatikusan letörli a táblákat.",
+      "Az adatok fizikai elhelyezkedése határozza meg a SELECT utasítások szintaxisát.",
+      "A fizikai tárolást kizárólag a felhasználói programok végezhetik."
+    ],
+    "helyes_valasz": "Az alkalmazások működése független az adatok tényleges fizikai tárolási és adatelérési módjától.",
+    "magyarazat": "A fizikai adatfüggetlenség miatt a háttértár vagy az indexstruktúra megváltoztatása nem igényli az alkalmazásprogramok átírását."
+  },
+  {
+    "id": 24,
+    "fejezet": "02_Adatbázis-kezelés_alapjai",
+    "kerdes": "Milyen feltételeknek kell teljesülnie ahhoz, hogy egy reláció I. normálformában (1NF) legyen?",
+    "opciok": [
+      "Minden rekord különbözik, azonos a mezők száma és sorrendje, és nincsenek többértékű (összetett) mezők.",
+      "Minden mező numerikus típusú és nincs benne elsődleges kulcs.",
+      "A tábla legalább 1000 rekordot tartalmaz és nincs benne külső kulcs.",
+      "Az attribútumok között tranzitív függőség áll fenn."
+    ],
+    "helyes_valasz": "Minden rekord különbözik, azonos a mezők száma és sorrendje, és nincsenek többértékű (összetett) mezők.",
+    "magyarazat": "Az 1NF alapfeltétele az atomi értékek jelenléte, vagyis nem lehetnek ismétlődő csoportok vagy többértékű mezők a táblában."
+  },
+  {
+    "id": 25,
+    "fejezet": "02_Adatbázis-kezelés_alapjai",
+    "kerdes": "Mi a II. normálforma (2NF) elérése során a fő feladat?",
+    "opciok": [
+      "A tábla 1NF-ben legyen, és meg kell szüntetni a részleges funkcionális függőségeket a kulcstól.",
+      "Minden mezőt át kell nevezni csupa nagybetűsre.",
+      "A táblát két egyforma másolatra kell bontani.",
+      "Meg kell szüntetni az összes idegen kulcsot."
+    ],
+    "helyes_valasz": "A tábla 1NF-ben legyen, és meg kell szüntetni a részleges funkcionális függőségeket a kulcstól.",
+    "magyarazat": "A 2NF megköveteli, hogy minden nem elsődleges attribútum a teljes kulcstól függjön, ne csak annak egy részétől."
+  },
+  {
+    "id": 26,
+    "fejezet": "02_Adatbázis-kezelés_alapjai",
+    "kerdes": "Mi a III. normálforma (3NF) előfeltétele és célja?",
+    "opciok": [
+      "A tábla 2NF-ben legyen, és meg kell szüntetni a nem elsődleges attribútumok közötti tranzitív függőségeket.",
+      "A tábla 1NF-ben legyen, és tartalmazzon legalább három összetett kulcsot.",
+      "Minden rekordot át kell másolni egy külső indextáblába.",
+      "Az adatbázis összes tábláját egyetlen nagy táblává kell egyesíteni."
+    ],
+    "helyes_valasz": "A tábla 2NF-ben legyen, és meg kell szüntetni a nem elsődleges attribútumok közötti tranzitív függőségeket.",
+    "magyarazat": "A 3NF célja a tranzitív függések kizárása, azaz nem elsődleges attribútum nem függhet egy másik nem elsődleges attribútumtól."
+  },
+  {
+    "id": 27,
+    "fejezet": "02_Adatbázis-kezelés_alapjai",
+    "kerdes": "Mi a CHECK megszorítás (constraint) szerepe az SQL tábladefinícióban?",
+    "opciok": [
+      "Tartományintegritást kényszerít ki egy meghatározott logikai kifejezéssel; ha a kiértékelés hamis, nem engedi felvinni az értéket.",
+      "Automatikusan generálja a sorok egyedi azonosítóját.",
+      "A törölt rekordokat menti el egy külön fájlba.",
+      "Biztosítja a felhasználók jelszavának titkosítását."
+    ],
+    "helyes_valasz": "Tartományintegritást kényszerít ki egy meghatározott logikai kifejezéssel; ha a kiértékelés hamis, nem engedi felvinni az értéket.",
+    "magyarazat": "A CHECK feltétel érvényesíti az üzleti szabályokat az oszlop értékeire (pl. ár > 0), elutasítva az érvénytelen adatokat."
+  },
+  {
+    "id": 28,
+    "fejezet": "02_Adatbázis-kezelés_alapjai",
+    "kerdes": "Mi a különbség a PRIMARY KEY és a UNIQUE megszorítás között?",
+    "opciok": [
+      "A PRIMARY KEY nem engedi meg a NULL értéket és táblánként csak egy lehet; a UNIQUE engedélyezheti a NULL értéket és több is lehet.",
+      "A UNIQUE megszorítás törli a tábla összes adatát, míg a PRIMARY KEY nem.",
+      "A PRIMARY KEY kizárólag szöveges mezőkre tehető, míg a UNIQUE csak számokra.",
+      "Nincs közöttük semmilyen különbség, teljesen felcserélhetők."
+    ],
+    "helyes_valasz": "A PRIMARY KEY nem engedi meg a NULL értéket és táblánként csak egy lehet; a UNIQUE engedélyezheti a NULL értéket és több is lehet.",
+    "magyarazat": "Az elsődleges kulcs az egyedi sorazonosító (NULL nem lehet), míg az UNIQUE alternatív kulcsok egyediségét garantálja."
+  },
+  {
+    "id": 29,
+    "fejezet": "02_Adatbázis-kezelés_alapjai",
+    "kerdes": "Mit adhatunk meg az ON DELETE záradékkal a FOREIGN KEY definíciójakor?",
+    "opciok": [
+      "Meghatározza, mi történjen a gyerektábla idegen kulcsos soraival (pl. CASCADE, SET NULL, NO ACTION), ha a szülőtábla sora törlődik.",
+      "Automatikusan letiltja a törlés funkciót a teljes adatbázisban.",
+      "Törli az adatbázis-kezelő szoftvert a szerverről.",
+      "Átnevezi a gyerektáblát a szülőtábla nevére."
+    ],
+    "helyes_valasz": "Meghatározza, mi történjen a gyerektábla idegen kulcsos soraival (pl. CASCADE, SET NULL, NO ACTION), ha a szülőtábla sora törlődik.",
+    "magyarazat": "Az ON DELETE opciók szabályozzák a hivatkozási integritást törlés esetén (pl. a CASCADE automatikusan törli a kapcsolódó gyermekrekordokat)."
+  },
+  {
+    "id": 30,
+    "fejezet": "02_Adatbázis-kezelés_alapjai",
+    "kerdes": "Milyen feltétellel bővíthető egy meglévő tábla új oszlophat a `ALTER TABLE reláció ADD attribútum adattípus;` paranccsal?",
+    "opciok": [
+      "Az új oszlop az utolsó pozícióra kerül, és kezdetben NOT NULL módosító nem adható meg rá (értéke a meglévő sorokban NULL lesz).",
+      "Az új oszlop automatikusan a tábla elsődleges kulcsává válik.",
+      "A meglévő összes rekord azonnal törlődik a táblából.",
+      "Az új oszlop mérete nem haladhatja meg az 1 bájtot."
+    ],
+    "helyes_valasz": "Az új oszlop az utolsó pozícióra kerül, és kezdetben NOT NULL módosító nem adható meg rá (értéke a meglévő sorokban NULL lesz).",
+    "magyarazat": "Új oszlop hozzáadásakor a már létező sorokban nincs érték az új mezőben, így az kezdetben csak NULL értéket vehet fel."
+  },
+  {
+    "id": 31,
+    "fejezet": "02_Adatbázis-kezelés_alapjai",
+    "kerdes": "Lehetséges-e közvetlenül csökkenteni egy oszlop szélességét vagy törölni egy oszlopot az alapszintű ALTER TABLE használatával?",
+    "opciok": [
+      "Nem lehetséges; ezt csak úgy érhetjük el, ha új üres táblát hozunk létre, átmásoljuk az adatokat, majd a régi táblát töröljük.",
+      "Igen, a DROP COLUMN paranccsal adatvesztés nélkül azonnal megtehető.",
+      "Igen, az UPDATE parancs automatikusan lecsökkenti az oszlopszélességet.",
+      "Kizárólag az adatbázis-szerver újraindítása után lehetséges."
+    ],
+    "helyes_valasz": "Nem lehetséges; ezt csak úgy érhetjük el, ha új üres táblát hozunk létre, átmásoljuk az adatokat, majd a régi táblát töröljük.",
+    "magyarazat": "A leírt alapszintű SQL szabvány szerint az oszlop méretének csökkentése vagy törlése csak táblamásolási eljárással garantálható biztonságosan."
+  },
+  {
+    "id": 32,
+    "fejezet": "02_Adatbázis-kezelés_alapjai",
+    "kerdes": "Milyen elv alapján működik az adatok karakteres összehasonlítása az SQL-ben?",
+    "opciok": [
+      "Balról jobbra haladva a karakterek belső kódja alapján történik, ahol a kis- és nagybetűk kódja eltérhet.",
+      "Kizárólag a szavak hossza alapján dönt a rendszer.",
+      "Véletlenszerűen választja ki a győztes karaktersorozatot.",
+      "A magánhangzók számát hasonlítja össze a két karakterláncban."
+    ],
+    "helyes_valasz": "Balról jobbra haladva a karakterek belső kódja alapján történik, ahol a kis- és nagybetűk kódja eltérhet.",
+    "magyarazat": "A karakterláncok összehasonlítása az egyes karakterek belső kódpozíciói (pl. ASCII/Unicode értékek) szerint történik balról jobbra."
+  },
+  {
+    "id": 33,
+    "fejezet": "02_Adatbázis-kezelés_alapjai",
+    "kerdes": "Milyen műveletsorrendi (precedencia) szabály érvényesül az SQL kifejezések kiértékelésekor?",
+    "opciok": [
+      "Zárójelek \\( \\rightarrow \\) Függvények \\( \\rightarrow \\) Hatványozás/Multiplikatív \\( \\rightarrow \\) Összevonási \\( \\rightarrow \\) Összehasonlító \\( \\rightarrow \\) Logikai (NOT, AND, OR).",
+      "Logikai OR \\( \\rightarrow \\) Összeadás \\( \\rightarrow \\) Zárójelek \\( \\rightarrow \\) Szorzás.",
+      "Minden művelet szigorúan jobbról balra értékelődik ki, függetlenül a zárójelektől.",
+      "A műveletek kiértékelési sorrendje tetszőlegesen változik minden lekérdezésben."
+    ],
+    "helyes_valasz": "Zárójelek \\( \\rightarrow \\) Függvények \\( \\rightarrow \\) Hatványozás/Multiplikatív \\( \\rightarrow \\) Összevonási \\( \\rightarrow \\) Összehasonlító \\( \\rightarrow \\) Logikai (NOT, AND, OR).",
+    "magyarazat": "A matematiakból ismert szabályok szerint a zárójelek és függvények az elsők, ezt követik az arithmetikai, összehasonlító és végül a logikai operátorok."
+  },
+  {
+    "id": 34,
+    "fejezet": "02_Adatbázis-kezelés_alapjai",
+    "kerdes": "Mikor kötelező megadni a mezőnevek listáját az `INSERT INTO táblanév VALUES (...)` utasításban?",
+    "opciok": [
+      "Ha nem minden attribútumhoz rendelünk értéket, vagy ha az értékeket nem a tábladefiníció sorrendjében adjuk meg.",
+      "Minden egyes beszúrásnál kötelező felsorolni a mezőneveket, kivétel nélkül.",
+      "Kizárólag akkor, ha a táblának van nézettáblája.",
+      "Ha a beszúrandó értékek csupa nullákból állnak."
+    ],
+    "helyes_valasz": "Ha nem minden attribútumhoz rendelünk értéket, vagy ha az értékeket nem a tábladefiníció sorrendjében adjuk meg.",
+    "magyarazat": "Amennyiben hiánytalanul és a definíció pontos sorrendjében adjuk meg az értékeket, az oszlopnevek elhagyhatók; egyébként kötelezők."
+  },
+  {
+    "id": 35,
+    "fejezet": "02_Adatbázis-kezelés_alapjai",
+    "kerdes": "Mi történik, ha az `UPDATE táblanév SET mező = érték` utasításból elmarad a WHERE záradék?",
+    "opciok": [
+      "Az utasítás a tábla összes sorára vonatkozni fog, és minden sorban módosítja a megadott mezőt.",
+      "A rendszer hibaüzenettel leáll és nem módosít egyetlen sort sem.",
+      "Kizárólag az első rekord módosul a táblában.",
+      "A tábla összes sora automatikusan törlődik."
+    ],
+    "helyes_valasz": "Az utasítás a tábla összes sorára vonatkozni fog, és minden sorban módosítja a megadott mezőt.",
+    "magyarazat": "WHERE szűrőfeltétel hiányában az UPDATE (és a DELETE is) a táblázat valamennyi rekordjára érvényesül."
+  }
+]

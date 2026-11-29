@@ -1,0 +1,457 @@
+[
+  {
+    "id": 1,
+    "fejezet": "Korábbi gyakorló feladatok",
+    "kerdes": "Melyik a lekérdezésfordítás első lépése az adatbázis-kezelő rendszerekben?",
+    "opciok": [
+      "Elemzés (az SQL utasítás szintaktikai ellenőrzése és az elemző fa felépítése).",
+      "Fizikai lekérdezésterv kiválasztása.",
+      "Pufferállományok lemezre írása.",
+      "Költségbecslési paraméterek újraszámolása."
+    ],
+    "helyes_valasz": "Elemzés (az SQL utasítás szintaktikai ellenőrzése és az elemző fa felépítése).",
+    "magyarazat": "A lekérdezésfordítás első lépése az elemzés, amely során az adatbázis-kezelő felépíti az utasítás szerkezetét leíró elemző fát."
+  },
+  {
+    "id": 2,
+    "fejezet": "Korábbi gyakorló feladatok",
+    "kerdes": "Mi a lekérdezés-optimalizálás (átírás) feladata a lekérdezésfordítás folyamatában?",
+    "opciok": [
+      "Az elemző fa átalakítása egy olyan logikai lekérdezéstervvé, amelynek várható kiértékelési költsége kisebb.",
+      "A felhasználói jelszavak és hozzáférési jogok ellenőrzése.",
+      "Az adatbázis fizikai blokkjainak töredezettségmentesítése.",
+      "A tranzakciós naplófájlok (LOG) automatikus mentése."
+    ],
+    "helyes_valasz": "Az elemző fa átalakítása egy olyan logikai lekérdezéstervvé, amelynek várható kiértékelési költsége kisebb.",
+    "magyarazat": "A lekérdezés-optimalizálás során a rendszer az algebrai kifejezést egy azzal ekvivalens, de hatékonyabban kiértékelhető logikai tervvé alakítja át."
+  },
+  {
+    "id": 3,
+    "fejezet": "Korábbi gyakorló feladatok",
+    "kerdes": "Mi történik a lekérdezésfordítás harmadik, fizikai terv előállítási lépésében?",
+    "opciok": [
+      "A logikai terv operátoraihoz konkrét algoritmusokat rendel a rendszer, és meghatározza a végrehajtási sorrendet, adathozzáférési módokat.",
+      "Létrejönnek a táblák elsődleges és idegen kulcsai.",
+      "A rendszer átkonvertálja az adattípusokat Unicode karakterkészletre.",
+      "Kiválasztásra kerül a végrehajtó felhasználó hálózati IP-címe."
+    ],
+    "helyes_valasz": "A logikai terv operátoraihoz konkrét algoritmusokat rendel a rendszer, és meghatározza a végrehajtási sorrendet, adathozzáférési módokat.",
+    "magyarazat": "A fizikai lekérdezésterv megadja a pontos algoritmusokat (pl. index scan, hash join) és a fizikai végrehajtáshoz szükséges paramétereket."
+  },
+  {
+    "id": 4,
+    "fejezet": "Korábbi gyakorló feladatok",
+    "kerdes": "Mit jelöl az 'M' költségbecslési paraméter a lekérdezés-optimalizálásban?",
+    "opciok": [
+      "A rendelkezésre álló memória puffer-blokkok számát.",
+      "A reláció összes rekordjának számát.",
+      "A lemezen elfoglalt blokkok teljes számát.",
+      "A különböző oszlopértékek számát."
+    ],
+    "helyes_valasz": "A rendelkezésre álló memória puffer-blokkok számát.",
+    "magyarazat": "Az M paraméter a memóriában elérhető pufferblokkok számát adja meg, amelyek a bemeneti adatok és a köztes eredmények tárolására szolgálnak."
+  },
+  {
+    "id": 5,
+    "fejezet": "Korábbi gyakorló feladatok",
+    "kerdes": "Mit ad meg a B(R) vagy B költségbecslési paraméter?",
+    "opciok": [
+      "Az R reláció tárolásához szükséges lemezblokkok számát.",
+      "Az R relációban lévő rekordok pontos számát.",
+      "A memóriában tárolható indexek számát.",
+      "Az R reláció elsődleges kulcsainak számát."
+    ],
+    "helyes_valasz": "Az R reláció tárolásához szükséges lemezblokkok számát.",
+    "magyarazat": "A B(R) paraméter a reláció fizikai terjedelmét írja le az általa elfoglalt háttértári blokkok számával."
+  },
+  {
+    "id": 6,
+    "fejezet": "Korábbi gyakorló feladatok",
+    "kerdes": "Mit fejez ki a T(R) vagy T költségbecslési paraméter?",
+    "opciok": [
+      "Az R reláció sorainak (rekordjainak) számát.",
+      "A rendelkezésre álló memóriablokkok számát.",
+      "Az R reláció oszlopainak (attribútumainak) számát.",
+      "A tranzakciók végrehajtási idejét másodpercben."
+    ],
+    "helyes_valasz": "Az R reláció sorainak (rekordjainak) számát.",
+    "magyarazat": "A T(R) a relációban található egyed-előfordulások (sorok/rekordok) teljes számát jelöli."
+  },
+  {
+    "id": 7,
+    "fejezet": "Korábbi gyakorló feladatok",
+    "kerdes": "Mit mutat meg a T/B hányados (blokkolási faktor)?",
+    "opciok": [
+      "Egy lemezblokkban átlagosan elférő rekordok számát.",
+      "Egy rekord fizikai méretét bájtokban.",
+      "A memóriában elférő blokkok arányát.",
+      "A másodlagos indexek számát a táblán."
+    ],
+    "helyes_valasz": "Egy lemezblokkban átlagosan elférő rekordok számát.",
+    "magyarazat": "A T/B hányados a blokkolási faktort (Bfr) adja meg, azaz hogy átlagosan hány adatrekord fér el egyetlen lemezblokkban."
+  },
+  {
+    "id": 8,
+    "fejezet": "Korábbi gyakorló feladatok",
+    "kerdes": "Mit jelöl a V(R, A) költségbecslési paraméter?",
+    "opciok": [
+      "Az R reláció A oszlopában található különböző (diszkrét) értékek számát.",
+      "Az A oszlop maximális bájtméretét.",
+      "Az A oszlopban előforduló NULL értékek számát.",
+      "Az A oszlophoz tartozó indexblokkok számát."
+    ],
+    "helyes_valasz": "Az R reláció A oszlopában található különböző (diszkrét) értékek számát.",
+    "magyarazat": "A V(R, A) az A attribútum értékkészletének diszkrét elemszámát jelöli, ami a szűrési szelektivitás becsléséhez nélkülözhetetlen."
+  },
+  {
+    "id": 9,
+    "fejezet": "Korábbi gyakorló feladatok",
+    "kerdes": "Melyik relációalgebrai művelet felel meg a SELECT záradéknak?",
+    "opciok": [
+      "Projekció / Vetítés (π).",
+      "Szelekció / Kiválasztás (σ).",
+      "Descartes-szorzat (×).",
+      "Csoportosítás (γ)."
+    ],
+    "helyes_valasz": "Projekció / Vetítés (π).",
+    "magyarazat": "A SELECT záradék az eredménytáblában megjelenítendő oszlopokat jelöli ki, ami a relációs algebrában a projekció (vetítés) művelete."
+  },
+  {
+    "id": 10,
+    "fejezet": "Korábbi gyakorló feladatok",
+    "kerdes": "Melyik relációalgebrai művelet felel meg a FROM záradéknak (ha a WHERE záradék hiányzik)?",
+    "opciok": [
+      "Descartes-szorzat (×).",
+      "Szelekció (σ).",
+      "Projekció (π).",
+      "Különbség (\\)."
+    ],
+    "helyes_valasz": "Descartes-szorzat (×).",
+    "magyarazat": "A FROM záradékban megadott táblák összefűzése szűrés nélkül a táblák Descartes-szorzatát eredményezi."
+  },
+  {
+    "id": 11,
+    "fejezet": "Korábbi gyakorló feladatok",
+    "kerdes": "Melyik relációalgebrai művelet felel meg a WHERE záradéknak?",
+    "opciok": [
+      "Szelekció / Kiválasztás (σ).",
+      "Projekció / Vetítés (π).",
+      "Unió (∪).",
+      "Rendezés (τ)."
+    ],
+    "helyes_valasz": "Szelekció / Kiválasztás (σ).",
+    "magyarazat": "A WHERE záradék a feltételnek megfelelő sorok szűrését végzi, ami a relációs algebrában a szelekció (kiválasztás) műveletének felel meg."
+  },
+  {
+    "id": 12,
+    "fejezet": "Korábbi gyakorló feladatok",
+    "kerdes": "Melyik relációalgebrai operátor tartozik a GROUP BY záradékhoz?",
+    "opciok": [
+      "Csoportosítás (γ).",
+      "Rendezés (τ).",
+      "Metszet (∩).",
+      "Természetes összekapcsolás (⋈)."
+    ],
+    "helyes_valasz": "Csoportosítás (γ).",
+    "magyarazat": "A GROUP BY záradék a sorok megadott attribútumok szerinti csoportosítását végzi, amelyet a gamma (γ) operátor jelöl."
+  },
+  {
+    "id": 13,
+    "fejezet": "Korábbi gyakorló feladatok",
+    "kerdes": "Mely parancsok tartoznak a DDL (Data Definition Language) csoportba?",
+    "opciok": [
+      "CREATE, ALTER, DROP.",
+      "INSERT, UPDATE, DELETE.",
+      "SELECT, WITH, MATCH.",
+      "GRANT, REVOKE, DENY."
+    ],
+    "helyes_valasz": "CREATE, ALTER, DROP.",
+    "magyarazat": "A DDL adatdefiníciós nyelv az adatbázis-objektumok szerkezetének létrehozására (CREATE), módosítására (ALTER) és törlésére (DROP) szolgál."
+  },
+  {
+    "id": 14,
+    "fejezet": "Korábbi gyakorló feladatok",
+    "kerdes": "Mely parancsok alkotják a DML (Data Manipulation Language) csoportot?",
+    "opciok": [
+      "INSERT, UPDATE, DELETE.",
+      "CREATE, ALTER, DROP.",
+      "SELECT, FETCH, JOIN.",
+      "GRANT, REVOKE, COMMIT."
+    ],
+    "helyes_valasz": "INSERT, UPDATE, DELETE.",
+    "magyarazat": "A DML az adatrekordok beszúrásáért (INSERT), módosításáért (UPDATE) és törléséért (DELETE) felelős utasításcsoport."
+  },
+  {
+    "id": 15,
+    "fejezet": "Korábbi gyakorló feladatok",
+    "kerdes": "Mit jelöl a DQL (vagy QL) rövidítés és mi az egyetlen alapvető utasítása?",
+    "opciok": [
+      "Data Query Language (Adatlekérdező nyelv), utasítása a SELECT.",
+      "Data Quality Control (Adatminőség-ellenőrzés), utasítása a CHECK.",
+      "Data Queue Logic (Adatsor-logika), utasítása a QUEUE.",
+      "Data Quick Load (Gyors adatbetöltés), utasítása a LOAD."
+    ],
+    "helyes_valasz": "Data Query Language (Adatlekérdező nyelv), utasítása a SELECT.",
+    "magyarazat": "A DQL az adatok visszakeresésére szolgáló lekérdező nyelv, amelynek központi utasítása a SELECT."
+  },
+  {
+    "id": 16,
+    "fejezet": "Korábbi gyakorló feladatok",
+    "kerdes": "Mekkora az INT adattípus értéktartománya és tárigénye az SQL Serverben?",
+    "opciok": [
+      "-2 147 483 648-tól +2 147 483 647-ig, tárigénye 4 bájt.",
+      "-32 768-tól +32 767-ig, tárigénye 2 bájt.",
+      "0-tól 255-ig, tárigénye 1 bájt.",
+      "-9 223 372 036 854 775 808-tól +9 223 372 036 854 775 807-ig, tárigénye 8 bájt."
+    ],
+    "helyes_valasz": "-2 147 483 648-tól +2 147 483 647-ig, tárigénye 4 bájt.",
+    "magyarazat": "Az INT típus 32 bites (4 bájtos) előjeles egész számokat tárol a megadott tartományban."
+  },
+  {
+    "id": 17,
+    "fejezet": "Korábbi gyakorló feladatok",
+    "kerdes": "Mekkora a SMALLINT adattípus értéktartománya és mérete?",
+    "opciok": [
+      "-32 768-tól +32 767-ig, tárigénye 2 bájt.",
+      "0-tól 255-ig, tárigénye 1 bájt.",
+      "-2 147 483 648-tól +2 147 483 647-ig, tárigénye 4 bájt.",
+      "-128-tól +127-ig, tárigénye 1 bájt."
+    ],
+    "helyes_valasz": "-32 768-tól +32 767-ig, tárigénye 2 bájt.",
+    "magyarazat": "A SMALLINT 16 bites (2 bájtos) előjeles egész szám, amelynek tartománya -32 768 és +32 767 közötti."
+  },
+  {
+    "id": 18,
+    "fejezet": "Korábbi gyakorló feladatok",
+    "kerdes": "Milyen értékeket vehet fel a TINYINT adattípus és mekkora a tárigénye?",
+    "opciok": [
+      "0 és 255 közötti előjel nélküli egész számokat, tárigénye 1 bájt.",
+      "-128 és +127 közötti előjeles egész számokat, tárigénye 1 bájt.",
+      "0 és 65 535 közötti számokat, tárigénye 2 bájt.",
+      "Kizárólag 0 vagy 1 értéket, tárigénye 1 bit."
+    ],
+    "helyes_valasz": "0 és 255 közötti előjel nélküli egész számokat, tárigénye 1 bájt.",
+    "magyarazat": "A TINYINT 1 bájton tárol előjel nélküli egész számokat 0-tól 255-ig."
+  },
+  {
+    "id": 19,
+    "fejezet": "Korábbi gyakorló feladatok",
+    "kerdes": "Miben különbözik a CHAR(n) a VARCHAR(n) adattípustól?",
+    "opciok": [
+      "A CHAR(n) fix hosszúságú (szóközökkel kiegészített), míg a VARCHAR(n) változó hosszúságú nem-Unicode karakterláncot tárol.",
+      "A CHAR(n) Unicode karaktereket tárol, míg a VARCHAR(n) nem.",
+      "A CHAR(n) csak számokat fogadhat el, a VARCHAR(n) betűket is.",
+      "Nincs különbség köztük, pontosan ugyanúgy tárolódnak a lemezen."
+    ],
+    "helyes_valasz": "A CHAR(n) fix hosszúságú (szóközökkel kiegészített), míg a VARCHAR(n) változó hosszúságú nem-Unicode karakterláncot tárol.",
+    "magyarazat": "A CHAR(n) mindig pontosan n bájt fizikai helyet foglal el, míg a VARCHAR(n) csak a ténylegesen beírt karakterek hosszát plusz a hosszleírót tárolja."
+  },
+  {
+    "id": 20,
+    "fejezet": "Korábbi gyakorló feladatok",
+    "kerdes": "Miért előnyös a sűrű indexelés az adatbázis-kezelésben?",
+    "opciok": [
+      "Az indexrekordok lényegesen kisebbek az adatrekordoknál, mindig rendezettek, és a kis méret miatt a memóriában tarthatók.",
+      "Mert megszünteti a táblák közötti idegen kulcsos kapcsolatokat.",
+      "Mert megakadályozza, hogy új sorokat szúrjunk be a táblába.",
+      "Mert a fizikai adatfájlnak kötelezően rendezettnek kell lennie."
+    ],
+    "helyes_valasz": "Az indexrekordok lényegesen kisebbek az adatrekordoknál, mindig rendezettek, és a kis méret miatt a memóriában tarthatók.",
+    "magyarazat": "A sűrű index előnye, hogy bár minden adatrekordhoz tartalmaz mutatót, az index tömör és rendezett, így gyors memóriabeli keresést biztosít rendezetlen adatfájlon is."
+  },
+  {
+    "id": 21,
+    "fejezet": "Korábbi gyakorló feladatok",
+    "kerdes": "Mi határozza meg egy reláció fokszámát?",
+    "opciok": [
+      "Az oszlopok (attribútumok) száma a relációsémában.",
+      "A sorok (rekordok) száma a táblában.",
+      "Az elsődleges kulcsok száma a táblában.",
+      "A táblához tartozó indexek száma."
+    ],
+    "helyes_valasz": "Az oszlopok (attribútumok) száma a relációsémában.",
+    "magyarazat": "A reláció foka a benne található attribútumok (oszlopok) számosságával egyenlő."
+  },
+  {
+    "id": 22,
+    "fejezet": "Korábbi gyakorló feladatok",
+    "kerdes": "Hányadfokú a GÉPJÁRMŰ(Tulajdonos, Rendszám, Alvázszám, gjFajta, Gyártmány, gjSzín) reláció?",
+    "opciok": [
+      "Hatodfokú (6 attribútumból áll).",
+      "Harmadfokú (3 kulcsmezőből áll).",
+      "Ötödfokú (5 mezőből áll).",
+      "Elsőfokú (1 egyedet ír le)."
+    ],
+    "helyes_valasz": "Hatodfokú (6 attribútumból áll).",
+    "magyarazat": "Mivel a sémában pontosan 6 tulajdonság (attribútum) van felsorolva, a reláció fokszáma 6."
+  },
+  {
+    "id": 23,
+    "fejezet": "Korábbi gyakorló feladatok",
+    "kerdes": "Mi a Második Normálforma (2NF) teljesülésének feltétele?",
+    "opciok": [
+      "A reláció 1NF-ben van, és minden nem-kulcs attribútum teljesen funkcionálisan függ a teljes elsődleges kulcstól.",
+      "A relációban nem szerepelhetnek idegen kulcsok.",
+      "Minden attribútumnak összetett adattípusúnak kell lennie.",
+      "A tábla sorainak száma nem haladhatja meg az 1000-et."
+    ],
+    "helyes_valasz": "A reláció 1NF-ben van, és minden nem-kulcs attribútum teljesen funkcionálisan függ a teljes elsődleges kulcstól.",
+    "magyarazat": "A 2NF kizárja a részleges funkcionális függőségeket, vagyis egyetlen nem-kulcs attribútum sem függhet az összetett kulcs egy valódi részhalmazától."
+  },
+  {
+    "id": 24,
+    "fejezet": "Korábbi gyakorló feladatok",
+    "kerdes": "Melyik NOT a nyomós érv amellett, hogy miért NEM alkalmas a táblázatkezelő (pl. Excel) nagyméretű adatbázis tárolására?",
+    "opciok": [
+      "Nem támogatja a színes cellaformázást és a grafikonkészítést.",
+      "Adatredundanciához vezet és nem biztosítja az adattípusok konzisztenciáját.",
+      "Nehezen kereshető, átláthatatlan és nem nyújt megfelelő adatbiztonságot.",
+      "Hiányzik belőle a tranzakciókezelés, a zárolás és a többszörös hozzáférés elleni védelem."
+    ],
+    "helyes_valasz": "Nem támogatja a színes cellaformázást és a grafikonkészítést.",
+    "magyarazat": "Az Excel kiválóan támogatja a cellaformázást és grafikongyártást, de az adatbázis-kezelési követelményeket (ACID, redundanciamentesség, típuskonzisztencia) nem garantálja."
+  },
+  {
+    "id": 25,
+    "fejezet": "Korábbi gyakorló feladatok",
+    "kerdes": "Hogyan adható meg SQL CHECK megszorításként a magyar irányítószám ellenőrzése (1011 és 9909 között)?",
+    "opciok": [
+      "CHECK (eirsz LIKE '[1-9][0-9][0-9][0-9]' AND CAST(eirsz AS INT) >= 1011)",
+      "CHECK (eirsz = '1011-9909')",
+      "CHECK (eirsz IN (1011, 9909))",
+      "CHECK (eirsz BETWEEN 'A' AND 'Z')"
+    ],
+    "helyes_valasz": "CHECK (eirsz LIKE '[1-9][0-9][0-9][0-9]' AND CAST(eirsz AS INT) >= 1011)",
+    "magyarazat": "A karakteres irányítószámnál először a mintaillesztést ellenőrizzük, majd típuskonverzióval (CAST) vizsgáljuk a numerikus alsó értékhatárt."
+  },
+  {
+    "id": 26,
+    "fejezet": "Korábbi gyakorló feladatok",
+    "kerdes": "Milyen CHECK megszorítással biztosítható, hogy a megadott személy legalább 18 éves legyen?",
+    "opciok": [
+      "CHECK (DATEDIFF(yy, eszdat, GETDATE()) >= 18)",
+      "CHECK (eszdat > 18)",
+      "CHECK (YEAR(eszdat) = 18)",
+      "CHECK (GETDATE() - eszdat = 18)"
+    ],
+    "helyes_valasz": "CHECK (DATEDIFF(yy, eszdat, GETDATE()) >= 18)",
+    "magyarazat": "A DATEDIFF(yy, eszdat, GETDATE()) függvény a születési dátum és a rendszerdátum között eltelt évek számát adja vissza."
+  },
+  {
+    "id": 27,
+    "fejezet": "Korábbi gyakorló feladatok",
+    "kerdes": "Milyen CHECK kifejezéssel ellenőrizhető a 6 karakteres Neptun-kód (csak nagybetűk és számok)?",
+    "opciok": [
+      "CHECK (neptun LIKE '[A-Z0-9][A-Z0-9][A-Z0-9][A-Z0-9][A-Z0-9][A-Z0-9]')",
+      "CHECK (LEN(neptun) = 6 AND neptun = 'A-Z')",
+      "CHECK (neptun BETWEEN 'AAAAAA' AND '999999')",
+      "CHECK (neptun IN ('NEPTUN'))"
+    ],
+    "helyes_valasz": "CHECK (neptun LIKE '[A-Z0-9][A-Z0-9][A-Z0-9][A-Z0-9][A-Z0-9][A-Z0-9]')",
+    "magyarazat": "A szögletes zárójelben megadott karakterosztály [A-Z0-9] mind a 6 pozícióra külön-külön érvényesíti a mintaillesztést."
+  },
+  {
+    "id": 28,
+    "fejezet": "Korábbi gyakorló feladatok",
+    "kerdes": "Mi a természetes összekapcsolás (R ⋈ S) képlete és levezetése?",
+    "opciok": [
+      "R ⋈ S = π_attribútumok(σ_R.A=S.A(R × S))",
+      "R ⋈ S = R ∪ S - (R ∩ S)",
+      "R ⋈ S = σ_A=B(R + S)",
+      "R ⋈ S = π_A(R) × π_B(S)"
+    ],
+    "helyes_valasz": "R ⋈ S = π_attribútumok(σ_R.A=S.A(R × S))",
+    "magyarazat": "A természetes összekapcsolás a Descartes-szorzatból képzett szelekcióból (közös mezők egyezősége) és a felesleges ismétlődő oszlop kiejtését végző projekcióból áll."
+  },
+  {
+    "id": 29,
+    "fejezet": "Korábbi gyakorló feladatok",
+    "kerdes": "Melyek a kulcs alapvető tulajdonságai a relációs adatmodellben?",
+    "opciok": [
+      "A relációnak pontosan egy sorát határozza meg egyértelműen, nincs valódi kulcs részhalmaza, és értéke nem lehet NULL.",
+      "Tetszőlegesen felvehet NULL értéket, ha a táblában több mint 100 sor van.",
+      "Csak egyetlen attribútumból állhat, összetett nem lehet.",
+      "Értéke minden frissítéskor automatikusa nullázódik."
+    ],
+    "helyes_valasz": "A relációnak pontosan egy sorát határozza meg egyértelműen, nincs valódi kulcs részhalmaza, és értéke nem lehet NULL.",
+    "magyarazat": "A kulcs egyértelműen azonosít egyetlen rekordot, minimális attribútumhalmazt alkot, és az entitás-integritás miatt nem tartalmazhat NULL-t."
+  },
+  {
+    "id": 30,
+    "fejezet": "Korábbi gyakorló feladatok",
+    "kerdes": "Melyik Armstrong 3 axiómája közül a tranzitivitás szabálya?",
+    "opciok": [
+      "Ha X → Y és Y → Z, akkor X → Z.",
+      "Ha Y ⊆ X, akkor X → Y.",
+      "Ha X → Y, akkor XZ → YZ.",
+      "Ha X → Y, akkor Y → X."
+    ],
+    "helyes_valasz": "Ha X → Y és Y → Z, akkor X → Z.",
+    "magyarazat": "A tranzitivitási axióma kimondja, hogy ha X meghatározza Y-t, és Y meghatározza Z-t, akkor X közvetlenül is meghatározza Z-t."
+  },
+  {
+    "id": 31,
+    "fejezet": "Korábbi gyakorló feladatok",
+    "kerdes": "Mit mond ki a reflexivitás axiómája?",
+    "opciok": [
+      "Ha Y ⊆ X, akkor X → Y (triviális függőség).",
+      "Ha X → Y, akkor Y → X.",
+      "Ha X → Y és Y → Z, akkor X → Z.",
+      "Ha X → Y, akkor XZ → YZ."
+    ],
+    "helyes_valasz": "Ha Y ⊆ X, akkor X → Y (triviális függőség).",
+    "magyarazat": "A reflexivitás szerint ha egy attribútumhalmaz tartalmazza egy másik részhalmazát, akkor az attribútumhalmaz egyértelműen meghatározza azt a részhalmazt."
+  },
+  {
+    "id": 32,
+    "fejezet": "Korábbi gyakorló feladatok",
+    "kerdes": "Mit mond ki a bővíthetőség axiómája?",
+    "opciok": [
+      "Ha X → Y, akkor tetszőleges Z attribútumhalmazra XZ → YZ.",
+      "Ha X → Y, akkor X → YZ.",
+      "Ha X → Y, akkor Z → Y.",
+      "Ha X → Y és Z → W, akkor XZ → Y."
+    ],
+    "helyes_valasz": "Ha X → Y, akkor tetszőleges Z attribútumhalmazra XZ → YZ.",
+    "magyarazat": "A bővíthetőség elve szerint ha X meghatározza Y-t, akkor a függőség mindkét oldalát ugyanazzal a Z halmazzal bővítve a függőség érvényes marad."
+  },
+  {
+    "id": 33,
+    "fejezet": "Korábbi gyakorló feladatok",
+    "kerdes": "Milyen opciók állíthatók be az idegen kulcsoknál az ON DELETE / ON UPDATE záradékban?",
+    "opciok": [
+      "NO ACTION, CASCADE, SET NULL, SET DEFAULT.",
+      "CREATE, DROP, ALTER, RENAME.",
+      "GRANT, REVOKE, DENY, ALLOW.",
+      "LOCK, SHARE, EXCLUSIVE, FREE."
+    ],
+    "helyes_valasz": "NO ACTION, CASCADE, SET NULL, SET DEFAULT.",
+    "magyarazat": "A hivatkozási épség megsértésekor az SQL Server 4 reakciót támogat: elutasítás (NO ACTION), gyűrűző módosítás/törlés (CASCADE), vagy a mező NULL-ra / alapértelmezettre állítása."
+  },
+  {
+    "id": 34,
+    "fejezet": "Korábbi gyakorló feladatok",
+    "kerdes": "Melyik a záradékok helyes kiértékelési sorrendje egy SQL SELECT lekérdezésben?",
+    "opciok": [
+      "1. FROM -> 2. WHERE -> 3. GROUP BY -> 4. HAVING -> 5. SELECT -> 6. ORDER BY",
+      "1. SELECT -> 2. FROM -> 3. WHERE -> 4. GROUP BY -> 5. HAVING -> 6. ORDER BY",
+      "1. WHERE -> 2. FROM -> 3. SELECT -> 4. ORDER BY -> 5. GROUP BY -> 6. HAVING",
+      "1. FROM -> 2. SELECT -> 3. WHERE -> 4. ORDER BY -> 5. GROUP BY -> 6. HAVING"
+    ],
+    "helyes_valasz": "1. FROM -> 2. WHERE -> 3. GROUP BY -> 4. HAVING -> 5. SELECT -> 6. ORDER BY",
+    "magyarazat": "Az adatbázis-kezelő először kijelöli az adatforrást (FROM), szűri a sorokat (WHERE), csoportosít (GROUP BY), szűri a csoportokat (HAVING), kiképezi az oszlopokat (SELECT), majd rendez (ORDER BY)."
+  },
+  {
+    "id": 35,
+    "fejezet": "Korábbi gyakorló feladatok",
+    "kerdes": "Miért kiegyensúlyozott keresőfa a B-fa az indexelésben?",
+    "opciok": [
+      "Mert a gyökértől minden levélelemig vezető út hossza pontosan azonos, mivel az elemek kiemelése mindig középen történik.",
+      "Mert a bal oldali részfában több elem van, mint a jobb oldaliban.",
+      "Mert a levelek a háttértár különböző lemezegységein helyezkednek el.",
+      "Mert az indexkulcsok automatikusan törlődnek minden lekérdezés után."
+    ],
+    "helyes_valasz": "Mert a gyökértől minden levélelemig vezető út hossza pontosan azonos, mivel az elemek kiemelése mindig középen történik.",
+    "magyarazat": "A B-fa alulról felfelé építkező kiegyensúlyozott fa, ahol a beszúráskor történő csúcsosztás garantálja, hogy minden levél azonos mélységben marad."
+  }
+]

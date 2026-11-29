@@ -1,0 +1,457 @@
+[
+  {
+    "id": 1,
+    "fejezet": "03_Relációs_algebra",
+    "kerdes": "Mi alkotja a relációs adatbázissémát a relációs adatmodellben?",
+    "opciok": [
+      "Relációsémák egy halmaza és az integritási megszorítások összessége.",
+      "Kizárólag a fizikai adatfájlok és az indexstruktúrák lemezcímei.",
+      "A felhasználói képernyők és a nyomtatási sablonok összessége.",
+      "Az SQL szerver hálózati portjai és jogosultsági táblái."
+    ],
+    "helyes_valasz": "Relációsémák egy halmaza és az integritási megszorítások összessége.",
+    "magyarazat": "A relációs adatbázisséma az adatstruktúrákat definiáló relációsémákból és a rajtuk értelmezett integritási szabályokból áll."
+  },
+  {
+    "id": 2,
+    "fejezet": "03_Relációs_algebra",
+    "kerdes": "Mi az eredménye egy relációs algebrai művelet végrehajtásának?",
+    "opciok": [
+      "Minden esetben egy újabb reláció.",
+      "Egy logikai igaz/hamis érték.",
+      "Egy statikus lemezképfájl.",
+      "Egy lezárt SQL tranzakció."
+    ],
+    "helyes_valasz": "Minden esetben egy újabb reláció.",
+    "magyarazat": "A relációs algebra zárt műveleti rendszert alkot, így bármely operátor alkalmazása újabb relációt hoz létre."
+  },
+  {
+    "id": 3,
+    "fejezet": "03_Relációs_algebra",
+    "kerdes": "Mi a tárolási anomália oka egy hibásan megtervezett relációsémában?",
+    "opciok": [
+      "Ugyanaz az adat feleslegesen több sorban is megismétlődik, ami tárpazarlást eredményez.",
+      "A lemez fizikai szektorai automatikusan zárolás alá kerülnek.",
+      "Az adatbázis-kezelő nem képes feldolgozni a karakteres mezőket.",
+      "A táblák sorszámozása megszakad az adatok beszúrásakor."
+    ],
+    "helyes_valasz": "Ugyanaz az adat feleslegesen több sorban is megismétlődik, ami tárpazarlást eredményez.",
+    "magyarazat": "A tárolási anomália a nem megfelelő adatstruktúra miatti felesleges redundanciából és a tárhely nem hatékony kihasználásából adódik."
+  },
+  {
+    "id": 4,
+    "fejezet": "03_Relációs_algebra",
+    "kerdes": "Milyen kockázattal jár a módosítási anomália a relációs adatbázisokban?",
+    "opciok": [
+      "Ha egy többször szereplő adatot nem frissítenek minden előfordulási helyén, az adatbázis inkonzisztenssé válik.",
+      "A módosított sorok automatikusan törlődnek a háttértárról.",
+      "A módosítási művelet után az elsődleges kulcs törlődik.",
+      "A lekérdezések eredménye csak karakteres típusú lehet."
+    ],
+    "helyes_valasz": "Ha egy többször szereplő adatot nem frissítenek minden előfordulási helyén, az adatbázis inkonzisztenssé válik.",
+    "magyarazat": "A módosítási anomália során az adatismétlődések miatti részleges frissítés ellentmondásos adatállapothoz vezet."
+  },
+  {
+    "id": 5,
+    "fejezet": "03_Relációs_algebra",
+    "kerdes": "Mi a törlési anomália lényege a relációs adatmodellben?",
+    "opciok": [
+      "Egy sor törlésével nem kívánt, egyéb fontos információk is véglegesen elvesznek a relációból.",
+      "A törlési utasítás lefutása után a teljes tábla automatikusan megsemmisül.",
+      "Kizárólag az indexkulcsok törlődnek, a tényleges sorok megmaradnak.",
+      "A törölt sorok helyére üres NULL értékek ékelődnek be."
+    ],
+    "helyes_valasz": "Egy sor törlésével nem kívánt, egyéb fontos információk is véglegesen elvesznek a relációból.",
+    "magyarazat": "Törlési anomália esetén az egyed-előfordulás törlése miatt olyan járulékos tények is kivesznek a rendszerből, amelyeket függetlenül kellene tárolni."
+  },
+  {
+    "id": 6,
+    "fejezet": "03_Relációs_algebra",
+    "kerdes": "Milyen eljárással szüntethetők meg a rosszul megtervezett relációsémák anomáliái?",
+    "opciok": [
+      "A relációk felbontásával, azaz dekompozícióval.",
+      "A relációk fizikai tömörítésével és titkosításával.",
+      "Az összes attribútum egyetlen közös táblába vonásával.",
+      "Az indexelési sémák automatikus kikapcsolásával."
+    ],
+    "helyes_valasz": "A relációk felbontásával, azaz dekompozícióval.",
+    "magyarazat": "A dekompozíció a relációséma kisebb, redundanciamentes sémákra történő szétbontása az anomáliák kiküszöbölése érdekében."
+  },
+  {
+    "id": 7,
+    "fejezet": "03_Relációs_algebra",
+    "kerdes": "Milyen típusú lekérdező nyelv a relációs algebra?",
+    "opciok": [
+      "Imperatív (procedurális) nyelv, amely lépésről lépésre megadja az eredmény előállításának menetét.",
+      "Deklaratív (nem-procedurális) nyelv, amely csak a kinyerni kívánt eredményt írja le.",
+      "Grafikus objektumorientált modellező nyelv.",
+      "Kizárólag hardveres alacsony szintű gépi nyelv."
+    ],
+    "helyes_valasz": "Imperatív (procedurális) nyelv, amely lépésről lépésre megadja az eredmény előállításának menetét.",
+    "magyarazat": "A relációs algebra procedurális jellegű, mert a műveletek konkrét sorrendjével specifikálja az információ kiszámítását."
+  },
+  {
+    "id": 8,
+    "fejezet": "03_Relációs_algebra",
+    "kerdes": "Miben különbözik a relációkalkulus a relációs algebrától?",
+    "opciok": [
+      "A relációkalkulus deklaratív nyelv, amely az eredmény tulajdonságait adja meg a végrehajtás lépései helyett.",
+      "A relációkalkulus nem képes lekérdezéseket végrehajtani a relációkon.",
+      "A relációkalkulus kizárólag numerikus értékek számítására használható.",
+      "A relációkalkulusban a lekérdezés eredménye sosem reláció."
+    ],
+    "helyes_valasz": "A relációkalkulus deklaratív nyelv, amely az eredmény tulajdonságait adja meg a végrehajtás lépései helyett.",
+    "magyarazat": "A relációkalkulus nem-procedurális szemléletű, ahol a felhasználó a kívánt eredmény halmazképzési szabályát (a 'mit') definiálja."
+  },
+  {
+    "id": 9,
+    "fejezet": "03_Relációs_algebra",
+    "kerdes": "Mit határoz meg a relációséma?",
+    "opciok": [
+      "A reláció nevét és az attribútumainak halmazát.",
+      "A tábla fizikai szektorainak elhelyezkedését a lemezen.",
+      "Az adatbázis-szerverhez csatlakozott felhasználók listáját.",
+      "A SQL tranzakciók logfájljának maximális méretét."
+    ],
+    "helyes_valasz": "A reláció nevét és az attribútumainak halmazát.",
+    "magyarazat": "A relációséma a reláció szerkezeti leírása, amely rögzíti a reláció nevét és az őt felépítő attribútumok nevét."
+  },
+  {
+    "id": 10,
+    "fejezet": "03_Relációs_algebra",
+    "kerdes": "Mit jelent a reláció foka a relációs adatmodellben?",
+    "opciok": [
+      "A relációsémában található attribútumok számát.",
+      "A relációban éppen tárolt sorok (rekordok) számát.",
+      "Az adatbázisban található táblák összességet.",
+      "Az indexkulcsok magasságát a B-fában."
+    ],
+    "helyes_valasz": "A relációsémában található attribútumok számát.",
+    "magyarazat": "A reláció foka (arity) a relációséma oszlopainak (attribútumainak) a számát jelöli."
+  },
+  {
+    "id": 11,
+    "fejezet": "03_Relációs_algebra",
+    "kerdes": "Milyen elvárás fogalmazódik meg az attribútumok értéktartományával (domain) szemben?",
+    "opciok": [
+      "Az attribútumok értékei csak atomiak (elemi, tovább nem bontható értékek) lehetnek.",
+      "Minden attribútumérték összetett tömb vagy struktúra kell legyen.",
+      "Az értékeknek kötelezően tetszőleges fájlformátumot kell felvenniük.",
+      "Az értéktartomány mérete szigorúan korlátozott 255 byte-ra."
+    ],
+    "helyes_valasz": "Az attribútumok értékei csak atomiak (elemi, tovább nem bontható értékek) lehetnek.",
+    "magyarazat": "A relációs modell megköveteli az attribútumértékek atomiságát, azaz az egyes komponensek nem lehetnek összetett struktúrák."
+  },
+  {
+    "id": 12,
+    "fejezet": "03_Relációs_algebra",
+    "kerdes": "Mit nevezünk a reláció aktuális előfordulásának?",
+    "opciok": [
+      "A reláció sorainak egy adott időpontban létező, éppen aktuális állapotát.",
+      "A relációséma elméleti, időben változatlan szerkezetét.",
+      "A tábla háttértáron lefoglalt fizikai blokkjait.",
+      "A lekérdezésekhez használt SQL parancsfájlokat."
+    ],
+    "helyes_valasz": "A reláció sorainak egy adott időpontban létező, éppen aktuális állapotát.",
+    "magyarazat": "A reláció előfordulása az adatbázis pillanatnyi tartalmát jelentő sorok halmaza, amely adatmódosítások hatására időben változik."
+  },
+  {
+    "id": 13,
+    "fejezet": "03_Relációs_algebra",
+    "kerdes": "Milyen feltételnek kell teljesülnie két reláció között az unió (egyesítés) művelet elvégzéséhez?",
+    "opciok": [
+      "A két relációnak azonos fokúnak (kompatibilis sémájúnak) kell lennie.",
+      "A két relációnak azonos számú sort kell tartalmaznia.",
+      "Az egyik relációnak a másik valódi részhalmazának kell lennie.",
+      "Mindkét relációban kötelező egyeznie az elsődleges kulcsok értékének."
+    ],
+    "helyes_valasz": "A két relációnak azonos fokúnak (kompatibilis sémájúnak) kell lennie.",
+    "magyarazat": "Az unió halmazművelet csak azonos fokú és kompatibilis értéktartományú attribútumokkal rendelkező relációk között értelmezett."
+  },
+  {
+    "id": 14,
+    "fejezet": "03_Relációs_algebra",
+    "kerdes": "Mi az unió (R ∪ S) művelet eredménye a relációs algebrában?",
+    "opciok": [
+      "Olyan reláció, amely az R és S összes sorát tartalmazza az ismétlődések kiszűrésével.",
+      "Olyan reláció, amely kizárólag a mindkét relációban megtalálható sorokat őrzi meg.",
+      "Az R sorainak és S oszlopainak Descartes-szorzata.",
+      "Olyan tábla, amely az R sorait tartalmazza az S sorainak kivételével."
+    ],
+    "helyes_valasz": "Olyan reláció, amely az R és S összes sorát tartalmazza az ismétlődések kiszűrésével.",
+    "magyarazat": "A relációs algebrai unió egyesíti a két reláció sorait, és mivel a reláció sorai halmazt alkotnak, az duplikációmentes."
+  },
+  {
+    "id": 15,
+    "fejezet": "03_Relációs_algebra",
+    "kerdes": "Mit tartalmaz az R ∩ S metszet művelet eredménye?",
+    "opciok": [
+      "Azokat a sorokat, amelyek mind az R, mind az S relációban előfordulnak.",
+      "Az R azon sorait, amelyek nem szerepelnek az S relációban.",
+      "Az R és S összes sorának minden lehetséges párosítását.",
+      "Az R attribútumainak és S sorainak unióját."
+    ],
+    "helyes_valasz": "Azokat a sorokat, amelyek mind az R, mind az S relációban előfordulnak.",
+    "magyarazat": "A metszet művelet a két kompatibilis reláció közös elemeit (sorait) választja ki."
+  },
+  {
+    "id": 16,
+    "fejezet": "03_Relációs_algebra",
+    "kerdes": "Mit eredményez az R \\ S különbség művelet?",
+    "opciok": [
+      "Az R reláció azon sorait, amelyek nem fordulnak elő az S relációban.",
+      "Az S reláció azon sorait, amelyek nem fordulnak elő az R relációban.",
+      "Az R és S megegyező sorainak halmazát.",
+      "Az R és S attribútumainak összefűzését."
+    ],
+    "helyes_valasz": "Az R reláció azon sorait, amelyek nem fordulnak elő az S relációban.",
+    "magyarazat": "A halmazképzési különbség az első operandus azon elemeit adja vissza, amelyek hiányoznak a második operandusból."
+  },
+  {
+    "id": 17,
+    "fejezet": "03_Relációs_algebra",
+    "kerdes": "Mi a vetítés (projekció, π) művelet feladata a relációs algebrában?",
+    "opciok": [
+      "A reláció oszlopai közül választ ki meghatározottakat, míg a többit elveti.",
+      "A reláció sorai közül szűri ki a feltételnek megfelelő rekordokat.",
+      "Két tábla sorait kapcsolja össze az azonos nevű mezők mentén.",
+      "Az adatbázis sémáját módosítja új oszlopok hozzáadásával."
+    ],
+    "helyes_valasz": "A reláció oszlopai közül választ ki meghatározottakat, míg a többit elveti.",
+    "magyarazat": "A projekció (π) az oszlopok szintjén hajt végre függőleges szűrést a reláció sémáján."
+  },
+  {
+    "id": 18,
+    "fejezet": "03_Relációs_algebra",
+    "kerdes": "Milyen SQL záradék felel meg a relációs algebrai projekció (π) műveletének?",
+    "opciok": [
+      "SELECT attribútumlista FROM R;",
+      "SELECT * FROM R WHERE feltétel;",
+      "SELECT * FROM R, S;",
+      "GROUP BY attribútumlista;"
+    ],
+    "helyes_valasz": "SELECT attribútumlista FROM R;",
+    "magyarazat": "Az SQL nyelvben a kiválasztandó oszlopok felsorolása a `SELECT` kulcsszó után felel meg a relációs algebrai vetítésnek."
+  },
+  {
+    "id": 19,
+    "fejezet": "03_Relációs_algebra",
+    "kerdes": "Mi a kiválasztás (szelekció, σ) művelet feladata a relációs algebrában?",
+    "opciok": [
+      "A reláció sorai közül választja ki azokat, amelyek kielégítenek egy megadott logikai feltételt.",
+      "A reláció oszlopait rendezi ABC sorrendbe.",
+      "Összekapcsolja két független tábla összes attribútumát.",
+      "Kiszűri az ismétlődő oszlopneveket a relációsémából."
+    ],
+    "helyes_valasz": "A reláció sorai közül választja ki azokat, amelyek kielégítenek egy megadott logikai feltételt.",
+    "magyarazat": "A szelekció (σ) a sorok szintjén végez vízszintes szűrést a megadott F logikai feltétel alapján."
+  },
+  {
+    "id": 20,
+    "fejezet": "03_Relációs_algebra",
+    "kerdes": "Milyen SQL záradék valósítja meg a relációs algebrai szelekciót (σ)?",
+    "opciok": [
+      "SELECT * FROM R WHERE feltétel;",
+      "SELECT oszlopok FROM R;",
+      "SELECT * FROM R CROSS JOIN S;",
+      "ORDER BY feltétel;"
+    ],
+    "helyes_valasz": "SELECT * FROM R WHERE feltétel;",
+    "magyarazat": "A sorok szűrése és a feltételek megadása az SQL-ben a `WHERE` záradékon keresztül történik."
+  },
+  {
+    "id": 21,
+    "fejezet": "03_Relációs_algebra",
+    "kerdes": "Mi a Descartes-szorzat (R × S) művelet eredménye?",
+    "opciok": [
+      "Olyan reláció, amely az R és S sorainak összes lehetséges párosítását tartalmazza.",
+      "Csak a megegyező elsődleges kulccsal rendelkező sorok párjai.",
+      "Az R és S sorainak uniója az ismétlődések nélkül.",
+      "Egy egyetlen sorból álló aggregált eredménytábla."
+    ],
+    "helyes_valasz": "Olyan reláció, amely az R és S sorainak összes lehetséges párosítását tartalmazza.",
+    "magyarazat": "A Descartes-szorzat az R reláció minden egyes sorát párosítja az S reláció minden egyes sorával."
+  },
+  {
+    "id": 22,
+    "fejezet": "03_Relációs_algebra",
+    "kerdes": "Hogyan kerülhető el a névütközés a Descartes-szorzat (R × S) eredményében azonos nevű attribútumok esetén?",
+    "opciok": [
+      "Minősített nevek használatával (például R.A és S.A).",
+      "Az azonos nevű attribútumok automatikus törlésével.",
+      "Az attribútumok típusának megváltoztatásával.",
+      "A sorszámozás felülírásával."
+    ],
+    "helyes_valasz": "Minősített nevek használatával (például R.A és S.A).",
+    "magyarazat": "Ha a két relációban azonos nevű oszlop szerepel, a minősített név (Táblanév.Oszlopnév) biztosítja az egyértelmű azonosítást."
+  },
+  {
+    "id": 23,
+    "fejezet": "03_Relációs_algebra",
+    "kerdes": "Mi a természetes összekapcsolás (Natural Join, R ⋈ S) alapvető szabálya?",
+    "opciok": [
+      "Az R és S azon sorait kapcsolja össze, amelyek megegyeznek az összes közös attribútumuk értékén.",
+      "Az R és S minden sorát feltétel nélkül párosítja egymással.",
+      "Kizárólag azokat a sorokat tartja meg, ahol az attribútumok értékei eltérnek.",
+      "Az R és S elsődleges kulcsait törli az eredményből."
+    ],
+    "helyes_valasz": "Az R és S azon sorait kapcsolja össze, amelyek megegyeznek az összes közös attribútumuk értékén.",
+    "magyarazat": "A természetes összekapcsolás automatikusan a sémák közös attribútumainak egyezőségére (R.A = S.A) szűr."
+  },
+  {
+    "id": 24,
+    "fejezet": "03_Relációs_algebra",
+    "kerdes": "Milyen alapműveletek egymás utáni végrehajtásával származtatható a természetes összekapcsolás (R ⋈ S)?",
+    "opciok": [
+      "Descartes-szorzat (R × S) ➔ Kiválasztás a közös mezők egyezőségére (σ R.A=S.A) ➔ Vetítés az ismétlődő oszlop elhagyásával (π).",
+      "Unió ➔ Metszet ➔ Különbség.",
+      "Projekció ➔ Szelekció ➔ Unió.",
+      "Szelekció ➔ Descartes-szorzat ➔ Csoportosítás."
+    ],
+    "helyes_valasz": "Descartes-szorzat (R × S) ➔ Kiválasztás a közös mezők egyezőségére (σ R.A=S.A) ➔ Vetítés az ismétlődő oszlop elhagyásával (π).",
+    "magyarazat": "A természetes összekapcsolás levezetési képlete: R ⋈ S = π(σ_{R.A=S.A}(R × S))."
+  },
+  {
+    "id": 25,
+    "fejezet": "03_Relációs_algebra",
+    "kerdes": "Miben tér el a Théta-összekapcsolás (R ⋈_F S) a természetes összekapcsolástól?",
+    "opciok": [
+      "A Théta-összekapcsolás tetszőleges összehasonlító (Théta) relációs operátort (<, >, =, ≤, ≥, ≠) megenged a feltételben.",
+      "A Théta-összekapcsolás nem használhat logikai operátorokat.",
+      "A Théta-összekapcsolás eredménye nem reláció, hanem egyetlen szám érték.",
+      "A Théta-összekapcsolás során a közös attribútumok automatikusan törlődnek."
+    ],
+    "helyes_valasz": "A Théta-összekapcsolás tetszőleges összehasonlító (Théta) relációs operátort (<, >, =, ≤, ≥, ≠) megenged a feltételben.",
+    "magyarazat": "A Théta-összekapcsolás egy általánosabb illesztés, ahol az F feltétel bármilyen relációs operátort tartalmazhat."
+  },
+  {
+    "id": 26,
+    "fejezet": "03_Relációs_algebra",
+    "kerdes": "Hogyan származtatható a Théta-összekapcsolás (R ⋈_F S) alapműveletekből?",
+    "opciok": [
+      "A Descartes-szorzatból kiindulva végrehajtott szelekcióval: σ_F (R × S).",
+      "A két reláció uniójának vett projekciójával.",
+      "Az R és S metszetének különbségképzésével.",
+      "Kizárólag aggregációs gamma művelettel."
+    ],
+    "helyes_valasz": "A Descartes-szorzatból kiindulva végrehajtott szelekcióval: σ_F (R × S).",
+    "magyarazat": "A Théta-összekapcsolás definíció szerint az R × S Descartes-szorzat F feltétel szerinti szelekciója."
+  },
+  {
+    "id": 27,
+    "fejezet": "03_Relációs_algebra",
+    "kerdes": "Miért tekinthetők az SQL relációk multihalmazoknak?",
+    "opciok": [
+      "Mert egy SQL lekérdezés eredménytáblájában ugyanaz a sor többször is megjelenhet.",
+      "Mert az SQL relációkban nem tárolhatók numerikus értékek.",
+      "Mert az SQL-ben tilos a GROUP BY záradék használata.",
+      "Mert a relációk oszlopai nem rendelkeznek fix típussal."
+    ],
+    "helyes_valasz": "Mert egy SQL lekérdezés eredménytáblájában ugyanaz a sor többször is megjelenhet.",
+    "magyarazat": "A tiszta halmazmodellel ellentétben az SQL-ben az eredménytáblák engedélyezik a sorok duplikációját (multiset)."
+  },
+  {
+    "id": 28,
+    "fejezet": "03_Relációs_algebra",
+    "kerdes": "Milyen operátor (gamma, γ) jelöli a csoportosítást és aggregációt a relációs algebrában?",
+    "opciok": [
+      "A kis gamma (γ) operátor.",
+      "A kis szigma (σ) operátor.",
+      "A pi (π) operátor.",
+      "A théta (Θ) operátor."
+    ],
+    "helyes_valasz": "A kis gamma (γ) operátor.",
+    "magyarazat": "A csoportosítás és az aggregált értékek kiszámításának relációs algebrai jele a γ (gamma)."
+  },
+  {
+    "id": 29,
+    "fejezet": "03_Relációs_algebra",
+    "kerdes": "Mit jelent a funkcionális függőség (X ➔ Y) egy R reláción?",
+    "opciok": [
+      "Ha a reláció bármely két sora megegyezik az X attribútumokon, akkor megegyeznek az Y attribútumokon is.",
+      "Az X attribútum értéke mindig kisebb kell legyen az Y attribútum értékénél.",
+      "Az Y attribútum fizikai tárhelye kétszerese az X attribútuménak.",
+      "Az X és Y attribútumok közötti kapcsolat kizárólag véletlenszerű."
+    ],
+    "helyes_valasz": "Ha a reláció bármely két sora megegyezik az X attribútumokon, akkor megegyeznek az Y attribútumokon is.",
+    "magyarazat": "Az X ➔ Y funkcionális függőség azt jelenti, hogy az X attribútumkészlet értéke egyértelműen meghatározza az Y attribútumkészlet értékét."
+  },
+  {
+    "id": 30,
+    "fejezet": "03_Relációs_algebra",
+    "kerdes": "Mit mond ki a reflexivitás szabálya az Armstrong-axiómákban?",
+    "opciok": [
+      "Ha Y ⊆ X, akkor X ➔ Y (triviális függőség).",
+      "Ha X ➔ Y és Y ➔ Z, akkor X ➔ Z.",
+      "Ha X ➔ Y, akkor XZ ➔ YZ.",
+      "Minden attribútum függ saját magától és a NULL értéktől."
+    ],
+    "helyes_valasz": "Ha Y ⊆ X, akkor X ➔ Y (triviális függőség).",
+    "magyarazat": "A reflexivitás axiómája szerint egy attribútumhalmaz egyértelműen meghatározza a saját részhalmazait."
+  },
+  {
+    "id": 31,
+    "fejezet": "03_Relációs_algebra",
+    "kerdes": "Mit mond ki a tranzitivitás szabálya az Armstrong-axiómákban?",
+    "opciok": [
+      "Ha X ➔ Y és Y ➔ Z teljesül egy reláción, akkor X ➔ Z is teljesül.",
+      "Ha X ➔ Y, akkor Y ➔ X is automatikusan igaz.",
+      "Ha X ➔ Y, akkor XZ ➔ YZ.",
+      "Ha X ⊆ Y, akkor Y ➔ X."
+    ],
+    "helyes_valasz": "Ha X ➔ Y és Y ➔ Z teljesül egy reláción, akkor X ➔ Z is teljesül.",
+    "magyarazat": "A tranzitivitás elve alapján a funkcionális függőségek láncolhatók: ha X meghatározza Y-t, Y pedig Z-t, akkor X is meghatározza Z-t."
+  },
+  {
+    "id": 32,
+    "fejezet": "03_Relációs_algebra",
+    "kerdes": "Mit mond ki a bővíthetőség szabálya az Armstrong-axiómákban?",
+    "opciok": [
+      "Ha X ➔ Y teljesül, akkor tetszőleges Z attribútumhalmazzal bővítve XZ ➔ YZ is teljesül.",
+      "Ha X ➔ Y, akkor X ➔ YZ is automatikusan igaz.",
+      "Ha X ➔ Y, akkor Z ➔ Y is teljesül.",
+      "Ha X ⊆ Y, akkor XZ ➔ Y."
+    ],
+    "helyes_valasz": "Ha X ➔ Y teljesül, akkor tetszőleges Z attribútumhalmazzal bővítve XZ ➔ YZ is teljesül.",
+    "magyarazat": "A bővíthetőség axiómája szerint ha egy függőség fennáll, mindkét oldalt ugyanazzal a Z halmazzal bővítve a függőség érvényes marad."
+  },
+  {
+    "id": 33,
+    "fejezet": "03_Relációs_algebra",
+    "kerdes": "Mi a kulcs pontos definíciója a relációs adatmodellben?",
+    "opciok": [
+      "Attribútumok olyan minimális halmaza, amelynél a reláció előfordulásaiban nincs két olyan sor, amelyek a kulcs attribútumain megegyeznének.",
+      "A reláció első olyan oszlopa, amely egész számokat tartalmaz.",
+      "Az összes olyan attribútum uniója, amelyek értéke nem NULL.",
+      "A tábla fizikai sorainak automatikusan növekvő sorszáma."
+    ],
+    "helyes_valasz": "Attribútumok olyan minimális halmaza, amelynél a reláció előfordulásaiban nincs két olyan sor, amelyek a kulcs attribútumain megegyeznének.",
+    "magyarazat": "A kulcs egyértelműen azonosítja a reláció sorait, és nem tartalmaz felesleges (elhagyható) attribútumot."
+  },
+  {
+    "id": 34,
+    "fejezet": "03_Relációs_algebra",
+    "kerdes": "Milyen megszorítás érvényes a kulcsot alkotó attribútumok értékeire?",
+    "opciok": [
+      "A kulcs attribútumai nem vehetnek fel NULL (nulla-) értéket.",
+      "A kulcs attribútumai csak pozitív egész számok lehetnek.",
+      "A kulcs értékének hossza nem haladhatja meg a 10 karaktert.",
+      "A kulcsattribútumoknak kötelezően idegen kulcsnak is lenniük kell."
+    ],
+    "helyes_valasz": "A kulcs attribútumai nem vehetnek fel NULL (nulla-) értéket.",
+    "magyarazat": "A kulcs tulajdonságai nem tartalmazhatnak NULL értéket, mivel az azonosíthatóság garantálásához minden sorban jelen kell lenniük."
+  },
+  {
+    "id": 35,
+    "fejezet": "03_Relációs_algebra",
+    "kerdes": "Hány kulcsa lehet egy relációnak a relációs adatmodell szabályai szerint?",
+    "opciok": [
+      "Minden relációnak van legalább egy kulcsa, de egy relációnak akár több kulcsa (kulcsjelöltje) is lehet.",
+      "Szigorúan és kizárólag csak egyetlen kulcsa lehet minden relációnak.",
+      "Egy relációnak nem lehet kulcsa, ha több mint 5 attribútumból áll.",
+      "A kulcsok száma pontosan megegyezik a sorok számával."
+    ],
+    "helyes_valasz": "Minden relációnak van legalább egy kulcsa, de egy relációnak akár több kulcsa (kulcsjelöltje) is lehet.",
+    "magyarazat": "Minden reláció rendelkezik legalább egy kulccsal (a legrosszabb esetben az összes attribútum együtt alkot kulcsot), és létezhet több alternatív kulcsjelölt is."
+  }
+]

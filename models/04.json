@@ -1,0 +1,496 @@
+[
+  {
+    "id": 1,
+    "fejezet": "04_Tárolásszervezés_Indexelés_Bfa",
+    "kerdes": "Hány bájtos tárolási mérettel ábrázolja az adatbázis-kezelő a pontos számokat (smallint, int)?",
+    "opciok": [
+      "2 vagy 4 bájt",
+      "1 vagy 2 bájt",
+      "8 vagy 16 bájt",
+      "Kizárólag 1 bájt"
+    ],
+    "helyes_valasz": "2 vagy 4 bájt",
+    "magyarazat": "A pontos számok tárolására az adatbázis-kezelő rendszerek a smallint esetén 2 bájtot, az int esetén 4 bájtot használnak."
+  },
+  {
+    "id": 2,
+    "fejezet": "04_Tárolásszervezés_Indexelés_Bfa",
+    "kerdes": "Hogyan tárolódnak a rögzített hosszúságú karakterláncok (CHAR(n)) a fizikai háttértáron?",
+    "opciok": [
+      "Pontosan n bájtból álló tömbben, ahol a rövidebb szövegeket helykitöltő töltelékkarakterrel egészíti ki a rendszer.",
+      "Változó hosszúságú bájtsorozatként, n+1 bájtos helyfoglalással.",
+      "Tömörített Unicode formátumban, dinamikusan változó tömbmérettel.",
+      "Kizárólag különálló mutatóállományokban elhelyezve."
+    ],
+    "helyes_valasz": "Pontosan n bájtból álló tömbben, ahol a rövidebb szövegeket helykitöltő töltelékkarakterrel egészíti ki a rendszer.",
+    "magyarazat": "A CHAR(n) rögzített méretű tömböt foglal le, és ha a megadott karakterlánc rövidebb n-nél, a fennmaradó helyet töltelékkarakterekkel tölti ki."
+  },
+  {
+    "id": 3,
+    "fejezet": "04_Tárolásszervezés_Indexelés_Bfa",
+    "kerdes": "Mekkora fizikai tárolóhelyet igényel egy VARCHAR(n) típusú változó hosszúságú karakterlánc?",
+    "opciok": [
+      "A konkret adat hosszától függően n+1 bájtot rendel a karakterlánchoz.",
+      "Minden esetben pontosan n bájtot foglal le függetlenül a tartalomtól.",
+      "Fixen 8 bájtot a memóriában és 16 bájtot a lemezen.",
+      "A karakterek számának négyzetével arányos bájtot."
+    ],
+    "helyes_valasz": "A konkret adat hosszától függően n+1 bájtot rendel a karakterlánchoz.",
+    "magyarazat": "A VARCHAR(n) adattípus dinamikusan a ténylegesen beírt karakterek számának megfelelő helyet foglalja le, kiegészítve 1 bájt hosszjelzővel."
+  },
+  {
+    "id": 4,
+    "fejezet": "04_Tárolásszervezés_Indexelés_Bfa",
+    "kerdes": "Milyen formátumban ábrázolja a fizikai tároló a DATE és a TIME adattípusokat?",
+    "opciok": [
+      "A DATE típust 10 karakteres (ÉÉÉÉ-HH-NN), a TIME típust 8 karakteres (ÓÓ:PP:MM.másodperctört) lánccal ábrázolja.",
+      "A DATE és TIME típusokat egyaránt 4 bájtos bináris egész számként tárolja.",
+      "A DATE típust 4 karakteres, a TIME típust 12 karakteres lánccal ábrázolja.",
+      "Mindkét típust kizárólag UNIX időbélyegként (64 bites float) ábrázolja."
+    ],
+    "helyes_valasz": "A DATE típust 10 karakteres (ÉÉÉÉ-HH-NN), a TIME típust 8 karakteres (ÓÓ:PP:MM.másodperctört) lánccal ábrázolja.",
+    "magyarazat": "A DATE 10 karakter hosszúságú naptári formátumban (ÉÉÉÉ-HH-NN), míg a TIME 8 karakteres időformátumban tárolódik."
+  },
+  {
+    "id": 5,
+    "fejezet": "04_Tárolásszervezés_Indexelés_Bfa",
+    "kerdes": "Hogyan ábrázolhatók a bitképek (BIT(n)) és a logikai Boolean értékek a fizikai bájtsorozatokban?",
+    "opciok": [
+      "8 bitet 1 bájtba fognak át; a Boolean igaz értéket 11111111 vagy 10000000, a hamis értéket 00000000 képviseli.",
+      "Minden egyes bithez külön 1 kilóbájtos lemezblokkot rendel a rendszer.",
+      "A Boolean értékeket kizárólag ASCII karaktersorozatként ('TRUE'/'FALSE') tárolja.",
+      "A bitképeket tömörítetlen 32 bites lebegőpontos tömbökbe szervezi."
+    ],
+    "helyes_valasz": "8 bitet 1 bájtba fognak át; a Boolean igaz értéket 11111111 vagy 10000000, a hamis értéket 00000000 képviseli.",
+    "magyarazat": "A bitek tömörítéséhez 8 bit kerül egy bájtba, míg a logikai értékeknél a könnyebb ellenőrizhetőség miatt a teljes bájt csupa 1-es vagy csupa 0-s bájtként tárolódik."
+  },
+  {
+    "id": 6,
+    "fejezet": "04_Tárolásszervezés_Indexelés_Bfa",
+    "kerdes": "Mi a fizikai tárolásszervezés elsődleges célja az adatbázis-kezelő rendszerekben?",
+    "opciok": [
+      "A lekérdezések hatékonyabb végrehajtása úgy, hogy a futási idő az eredmény méretével legyen arányos, ne a kiindulási reláció méretével.",
+      "A lemezszektorok fizikai átnevezése és a hálózati sávszélesség korlátozása.",
+      "A relációs algebrabeli kifejezésfák törlése a memóriából.",
+      "Az adatbázis-kezelő szoftver forráskódjának titkosítása a háttértáron."
+    ],
+    "helyes_valasz": "A lekérdezések hatékonyabb végrehajtása úgy, hogy a futási idő az eredmény méretével legyen arányos, ne a kiindulási reláció méretével.",
+    "magyarazat": "A fizikai szervezés célja a minimális I/O műveletigény elérése, így a lekérdezés ideje a megtalált válaszok számától függ, nem a teljes adatbázis méretétől."
+  },
+  {
+    "id": 7,
+    "fejezet": "04_Tárolásszervezés_Indexelés_Bfa",
+    "kerdes": "Milyen elemekből épül fel a fizikai adatmodell hierarchiája?",
+    "opciok": [
+      "Adatállományok (fájlok), Blokkok, Rekordok és Mezők.",
+      "Táblák, Nézetek, Indexek és Triggerek.",
+      "SQL szkriptek, Tranzakciók, Zárolások és Naplók.",
+      "Szerverek, Hálózati kártyák, Routerek és Kábelek."
+    ],
+    "helyes_valasz": "Adatállományok (fájlok), Blokkok, Rekordok és Mezők.",
+    "magyarazat": "A fizikai adatmodell legalacsonyabb szintű építőkövei a fájlokban elhelyezkedő blokkok, az azokban tárolt rekordok és a rekordokat alkotó mezők."
+  },
+  {
+    "id": 8,
+    "fejezet": "04_Tárolásszervezés_Indexelés_Bfa",
+    "kerdes": "Mi a táblatér (tablespace) szerepe az adatbázis fizikai és logikai szerkezetének összekapcsolásában?",
+    "opciok": [
+      "Olyan logikai struktúra, amely meghatározza, hogy a felhasználói táblák adatai milyen fizikai állományokban tárolódnak.",
+      "Egy memóriabeli átmeneti tároló, amely kizárólag a hálózati csomagokat puffereli.",
+      "A relációs adatbázisok elsődleges kulcsait nyilvántartó kataszter.",
+      "Az operációs rendszer által használt virtuális memóriafájl."
+    ],
+    "helyes_valasz": "Olyan logikai struktúra, amely meghatározza, hogy a felhasználói táblák adatai milyen fizikai állományokban tárolódnak.",
+    "magyarazat": "A táblatér hidat képez a logikai táblák és a lemezen lévő fizikai adatfájlok között, lehetővé téve a tárolási paraméterek testreszabását."
+  },
+  {
+    "id": 9,
+    "fejezet": "04_Tárolásszervezés_Indexelés_Bfa",
+    "kerdes": "Mi az adatlap (page) definíciója és milyen kapcsolatban áll az operációs rendszer lemezblokkjával?",
+    "opciok": [
+      "Az a beolvasási egység, amit a DBMS egyszerre olvas a memóriába; mérete megegyezik a lemezblokk méretével vagy annak egész számú többszörösével.",
+      "A tábla egyetlen sora, amely független a lemezblokkok fizikai korlátaitól.",
+      "Egy fixen 1 megabájtes memóriatartomány, amely csak indexeket tartalmazhat.",
+      "A lemez fizikai szektorainak elméleti összege, amely nem olvasható fel a RAM-ba."
+    ],
+    "helyes_valasz": "Az a beolvasási egység, amit a DBMS egyszerre olvas a memóriába; mérete megegyezik a lemezblokk méretével vagy annak egész számú többszörösével.",
+    "magyarazat": "Az adatlap az I/O átvitel alapegysége az adatbázis-kezelő és a háttértár között, mérete a fizikai lemezblokkhoz igazodik."
+  },
+  {
+    "id": 10,
+    "fejezet": "04_Tárolásszervezés_Indexelés_Bfa",
+    "kerdes": "Mit tartalmaz az adatrekord fejléce a fizikai struktúrában?",
+    "opciok": [
+      "Adminisztrációs információkat (törölt-e, reláció azonosítója), mezőtípusokat, időbélyeget és esetleges mutatókat vagy offset táblát.",
+      "Kizárólag a tábla nevét és a felhasználó jelszavát.",
+      "A lemez fizikai fordulatszámát és a szektorfejek helyzetét.",
+      "A lekérdezést futtató SQL utasítás teljes szövegét."
+    ],
+    "helyes_valasz": "Adminisztrációs információkat (törölt-e, reláció azonosítója), mezőtípusokat, időbélyeget és esetleges mutatókat vagy offset táblát.",
+    "magyarazat": "A rekord fejléce néhány bájtnyi felügyeleti adatot tárol, amely meghatározza a rekord állapotát, szerkezetét és a változó hosszúságú mezők elérését."
+  },
+  {
+    "id": 11,
+    "fejezet": "04_Tárolásszervezés_Indexelés_Bfa",
+    "kerdes": "Milyen elemekből épül fel egyetlen mező fizikai szerkezete a rekordon belül?",
+    "opciok": [
+      "Hossz, NULL jelző és Érték.",
+      "Típus, Elérési út és Kulcsérték.",
+      "Fejléc, Blokkmutató és Adatlap.",
+      "Index, Elágazási tényező és Gyökér."
+    ],
+    "helyes_valasz": "Hossz, NULL jelző és Érték.",
+    "magyarazat": "Egy mező tárolásakor meg van adva annak hossza, a hiányzó adatot jelző NULL flag, valamint a tényleges adatérték."
+  },
+  {
+    "id": 12,
+    "fejezet": "04_Tárolásszervezés_Indexelés_Bfa",
+    "kerdes": "Milyen szerepet töltenek be a blokk- és rekordmutatók a tárolási szerkezetben?",
+    "opciok": [
+      "A blokk vagy rekord abszolút lemez/memóriacímét határozzák meg, összekötve a fizikai elemeket.",
+      "Megszámolják az adatbázisban lévő összes tábla számát.",
+      "Automatikusan törlik a nem használt indexeket.",
+      "A felhasználói jogosultságokat ellenőrzik a lekérdezés során."
+    ],
+    "helyes_valasz": "A blokk vagy rekord abszolút lemez/memóriacímét határozzák meg, összekötve a fizikai elemeket.",
+    "magyarazat": "A mutatók abszolút címzéssel biztosítják a blokkok közötti láncolást és a rekordok közvetlen elérését."
+  },
+  {
+    "id": 13,
+    "fejezet": "04_Tárolásszervezés_Indexelés_Bfa",
+    "kerdes": "Mi a következménye annak, ha egy adatrekord mérete meghaladja az adatlap méretét?",
+    "opciok": [
+      "Súlyos teljesítményproblémák lépnek fel, mivel az adatlap mérete nem lett jól megválasztva a táblatér létrehozásakor.",
+      "Az adatbázis-kezelő azonnal törli a teljes táblát a háttértárról.",
+      "A rekord automatikusan konvertálódik rögzített hosszúságú CHAR azonosítóvá.",
+      "Nem történik semmi, a lekérdezések sebessége exponenciálisan nő."
+    ],
+    "helyes_valasz": "Súlyos teljesítményproblémák lépnek fel, mivel az adatlap mérete nem lett jól megválasztva a táblatér létrehozásakor.",
+    "magyarazat": "Ha egy rekord nem fér rá egyetlen adatlapra, a DBMS-nek több lapot kell beolvasnia egyetlen sor eléréséhez, ami lerontja az I/O teljesítményt."
+  },
+  {
+    "id": 14,
+    "fejezet": "04_Tárolásszervezés_Indexelés_Bfa",
+    "kerdes": "Mit jelent a feltűzött (pinned) rekord fogalma?",
+    "opciok": [
+      "Olyan rekord, amelyre külső mutató mutat, így nem mozgatható el és törléskor sem foglalható el a helye bejegyzés hagyása nélkül.",
+      "Egy olyan rekord, amelyet a felhasználó megjelölt a kedvencek között.",
+      "Kizárólag a memóriában létező, lemezre soha ki nem írható adat.",
+      "Olyan hibás rekord, amely szintaktikai okokból nem módosítható."
+    ],
+    "helyes_valasz": "Olyan rekord, amelyre külső mutató mutat, így nem mozgatható el és törléskor sem foglalható el a helye bejegyzés hagyása nélkül.",
+    "magyarazat": "A feltűzött rekordok fizikai helye rögzített, mert elmozdításuk esetén a rájuk mutató címek érvénytelenné válnának."
+  },
+  {
+    "id": 15,
+    "fejezet": "04_Tárolásszervezés_Indexelés_Bfa",
+    "kerdes": "Mi a különbség a rögzített és a változó hosszúságú rekordok között?",
+    "opciok": [
+      "A rögzített hosszúságú rekord minden mezője fix méretű, míg a változó hosszúságú tartalmaz legalább egy változó méretű mezőt.",
+      "A rögzített rekordok nem tartalmazhatnak számokat, csak karaktereket.",
+      "A változó hosszúságú rekordok nem menthetők el lemezre, csak RAM-ban tárolhatók.",
+      "Nincs különbség, mindkét típus pontosan ugyanazt a memóriaszerkezetet használja."
+    ],
+    "helyes_valasz": "A rögzített hosszúságú rekord minden mezője fix méretű, míg a változó hosszúságú tartalmaz legalább egy változó méretű mezőt.",
+    "magyarazat": "A változó formátumú rekordok igazodnak a bennük tárolt adatok (pl. szövegek, képek) tényleges méretéhez, míg a rögzítettek statikus méretűek."
+  },
+  {
+    "id": 16,
+    "fejezet": "04_Tárolásszervezés_Indexelés_Bfa",
+    "kerdes": "Egy 8192 bájtos (8KB) blokkban 96 bájt a fejléc. Hány darab 416 bájtos rögzített rekord fér el benne?",
+    "opciok": [
+      "Maximum 19 rekord, és 192 bájt szabad hely marad.",
+      "Pontosan 20 rekord, maradék hely nélkül.",
+      "Legfeljebb 15 rekord, és 1024 bájt szabad hely marad.",
+      "32 rekord, mert a fejléc nem foglal helyet."
+    ],
+    "helyes_valasz": "Maximum 19 rekord, és 192 bájt szabad hely marad.",
+    "magyarazat": "A fejléc levonása után 8096 bájt marad az adatoknak. A 8096 / 416 osztás eredménye 19,46, azaz 19 teljes rekord fér el, 192 bájt maradékkal."
+  },
+  {
+    "id": 17,
+    "fejezet": "04_Tárolásszervezés_Indexelés_Bfa",
+    "kerdes": "Mit fejez ki a blokkolási faktor (Bfr)?",
+    "opciok": [
+      "Az egy blokkban elférő rekordok átlagos számát.",
+      "A lemezblokkok fizikai törléséhez szükséges időt.",
+      "Az adatbázisban lévő táblák és nézetek arányát.",
+      "A hálózati sávszélesség maximális korlátját."
+    ],
+    "helyes_valasz": "Az egy blokkban elférő rekordok átlagos számát.",
+    "magyarazat": "A blokkolási faktor (Bfr) megadja, hogy átlagosan hány adatrekord helyezhető el egyetlen lemezblokkban."
+  },
+  {
+    "id": 18,
+    "fejezet": "04_Tárolásszervezés_Indexelés_Bfa",
+    "kerdes": "Mikor válik szükségessé az átnyúló rekord (spanning record) alkalmazása?",
+    "opciok": [
+      "Ha egy változó hosszúságú rekord a módosítás után már nem fér be a saját blokkjába, ezért átnyúlik a következőbe.",
+      "Ha a táblának egynél több elsődleges kulcsa van definiálva.",
+      "Ha a lekérdezés eredménye üres halmazt ad vissza.",
+      "Kizárólag a B-fák gyökércsúcsainak törlésekor."
+    ],
+    "helyes_valasz": "Ha egy változó hosszúságú rekord a módosítás után már nem fér be a saját blokkjába, ezért átnyúlik a következőbe.",
+    "magyarazat": "Az átnyúló rekord lehetővé teszi, hogy a megnövekedett méretű rekord folytatása egy szomszédos blokkban tárolódjon."
+  },
+  {
+    "id": 19,
+    "fejezet": "04_Tárolásszervezés_Indexelés_Bfa",
+    "kerdes": "Mi a túlcsordulási blokk (overflow block) feladata?",
+    "opciok": [
+      "Azoknak a rekordoknak a tárolása láncolt blokkban, amelyek szervezési szabályok miatt az adott blokkba tartoznának, de oda már nem férnek be.",
+      "A törölt rekordok végleges megsemmisítése és felülírása nullákkal.",
+      "Az SQL tranzakciók rollback naplózása a memóriában.",
+      "A másodlagos indexek automatikus törlése."
+    ],
+    "helyes_valasz": "Azoknak a rekordoknak a tárolása láncolt blokkban, amelyek szervezési szabályok miatt az adott blokkba tartoznának, de oda már nem férnek be.",
+    "magyarazat": "A túlcsordulási blokkhoz mutatóval kapcsolódik a főblokk, így a megtelt blokkba tartozó új elemek a láncolt blokkba kerülnek."
+  },
+  {
+    "id": 20,
+    "fejezet": "04_Tárolásszervezés_Indexelés_Bfa",
+    "kerdes": "Hogyan mérjük és becsüljük meg a fizikai adatbázis-műveletek költségét?",
+    "opciok": [
+      "A lemezről történő blokk-olvasások és -írások (I/O műveletek) számával.",
+      "A memóriában végrehajtott összeadások számával.",
+      "A táblákban lévő oszlopok és attributumok számával.",
+      "Kizárólag a hálózati válaszidő milliszekundumaival."
+    ],
+    "helyes_valasz": "A lemezről történő blokk-olvasások és -írások (I/O műveletek) számával.",
+    "magyarazat": "A fizikai műveletigény meghatározásakor a lemezegység lassúsága miatt a blokk-olvasások és -írások száma a domináns költségtényező."
+  },
+  {
+    "id": 21,
+    "fejezet": "04_Tárolásszervezés_Indexelés_Bfa",
+    "kerdes": "Mi jellemzi a halom (heap) fájlszervezési módot?",
+    "opciok": [
+      "A rekordok rendezetlenül, a beszúrások sorrendjében vannak tárolva a blokkokban.",
+      "A rekordok szigorúan az elsődleges kulcs szerinti ábécésorrendben helyezkednek el.",
+      "A blokkok kizárólag mutatókat tartalmaznak, adatrekordokat nem.",
+      "Minden rekord különálló fizikai állományba kerül."
+    ],
+    "helyes_valasz": "A rekordok rendezetlenül, a beszúrások sorrendjében vannak tárolva a blokkokban.",
+    "magyarazat": "A halom fájlszervezésnél nincs logikai vagy kulcs szerinti rendezettség; az új rekordok a legutolsó szabad blokkba kerülnek."
+  },
+  {
+    "id": 22,
+    "fejezet": "04_Tárolásszervezés_Indexelés_Bfa",
+    "kerdes": "Mekkora a keresés átlagos költsége egy halom (heap) szervezésű adatállományban?",
+    "opciok": [
+      "n / (2 * Bfr) blokk-olvasás, azaz lineáris kereséssel átlagosan a blokkok felét kell beolvasni.",
+      "Kizárólag 1 blokk-olvasás, mert a halom automatikusan címzett.",
+      "log2(B) blokk-olvasás bináris kereséssel.",
+      "Pontosan n * Bfr blokk-olvasás."
+    ],
+    "helyes_valasz": "n / (2 * Bfr) blokk-olvasás, azaz lineáris kereséssel átlagosan a blokkok felét kell beolvasni.",
+    "magyarazat": "Rendezetlenség miatt a keresett rekord megtalálásához átlagosan a blokkok felét (B/2) kell végignézni lineáris pásztázással."
+  },
+  {
+    "id": 23,
+    "fejezet": "04_Tárolásszervezés_Indexelés_Bfa",
+    "kerdes": "Mekkora a rekord beszúrásának költsége halom (heap) fájlszervezés esetén?",
+    "opciok": [
+      "2 blokk-művelet (az utolsó blokk beolvasása és a beszúrás utáni kiírása).",
+      "log2(B) művelet a blokkok rendezése miatt.",
+      "n / Bfr művelet a teljes fájl átvizsgálása miatt.",
+      "0 művelet, mert a beszúrás a memóriában marad."
+    ],
+    "helyes_valasz": "2 blokk-művelet (az utolsó blokk beolvasása és a beszúrás utáni kiírása).",
+    "magyarazat": "A halom végére történő beszúráshoz elég beolvasni az utolsó blokkot (1 I/O), majd a rekord hozzáadása után visszírni azt (1 I/O)."
+  },
+  {
+    "id": 24,
+    "fejezet": "04_Tárolásszervezés_Indexelés_Bfa",
+    "kerdes": "Mekkora a törlés és a módosítás költsége halom (heap) fájlszervezésnél?",
+    "opciok": [
+      "n / (2 * Bfr) + 1 blokk-művelet (megkeressük a blokkot, majd a módosítás/törlés után kiírjuk).",
+      "Kizárólag 1 művelet.",
+      "log2(B) + 2 művelet.",
+      "n * Bfr művelet."
+    ],
+    "helyes_valasz": "n / (2 * Bfr) + 1 blokk-művelet (megkeressük a blokkot, majd a módosítás/törlés után kiírjuk).",
+    "magyarazat": "A módosítandó/törlendő rekord megkeresése átlagosan B/2 olvasást igényel, a változtatás utáni visszaszinkronizálás pedig +1 írást."
+  },
+  {
+    "id": 25,
+    "fejezet": "04_Tárolásszervezés_Indexelés_Bfa",
+    "kerdes": "Mekkora a keresés költsége rendezett fájlok esetén a blokkok száma (B) alapján?",
+    "opciok": [
+      "log2(B) blokk-olvasás bináris kereséssel.",
+      "n / (2 * Bfr) blokk-olvasás lineáris kereséssel.",
+      "Mindig pontosan 1 blokk-olvasás.",
+      "B^2 blokk-olvasás."
+    ],
+    "helyes_valasz": "log2(B) blokk-olvasás bináris kereséssel.",
+    "magyarazat": "Mivel a rekordok kulcs szerint rendezettek, a blokkok közötti felező (bináris) kereséssel log2(B) lépésben megtalálható a kívánt elem."
+  },
+  {
+    "id": 26,
+    "fejezet": "04_Tárolásszervezés_Indexelés_Bfa",
+    "kerdes": "Miért válik költségessé a beszúrás rendezett fájloknál, és hogyan kezelik ezt a problémát?",
+    "opciok": [
+      "A rendezettség fenntartásához sok rekordot arrébb kellene mozgatni, ezért túlcsordulási blokkokat alkalmaznak.",
+      "Mert a rendezett fájlok nem engedélyezik a beszúrást.",
+      "Mert minden beszúráskor újra kell formázni a merevlemezt.",
+      "Mert a bináris keresés törli a meglévő rekordokat."
+    ],
+    "helyes_valasz": "A rendezettség fenntartásához sok rekordot arrébb kellene mozgatni, ezért túlcsordulási blokkokat alkalmaznak.",
+    "magyarazat": "A fizikai átrendezés helyett a megtelt rendezett blokkokhoz túlcsordulási blokkokat láncolnak a beszúrás meggyorsítására."
+  },
+  {
+    "id": 27,
+    "fejezet": "04_Tárolásszervezés_Indexelés_Bfa",
+    "kerdes": "Mi az index struktúrák szerepe és mi az indexkulcs?",
+    "opciok": [
+      "A rekordok gyorsabb megkeresését elősegítő adatszerkezet; az index alapjául szolgáló oszlopok az indexkulcsok.",
+      "A tábla adatainak végleges törlésére szolgáló parancs.",
+      "Az adatbázis-szerver felhasználóinak azonosítói.",
+      "A lemez szektorait fizikai védelemmel ellátó kód."
+    ],
+    "helyes_valasz": "A rekordok gyorsabb megkeresését elősegítő adatszerkezet; az index alapjául szolgáló oszlopok az indexkulcsok.",
+    "magyarazat": "Az index egy keresést gyorsító kiegészítő struktúra, amely (indexkulcs, mutató) párokat tartalmaz a sorok célzott eléréséhez."
+  },
+  {
+    "id": 28,
+    "fejezet": "04_Tárolásszervezés_Indexelés_Bfa",
+    "kerdes": "Mi a sűrű index (dense index) definíciója?",
+    "opciok": [
+      "Olyan index, amely minden egyes adatrekordra vonatkozóan tartalmaz egy (kulcs, mutató) bejegyzést.",
+      "Olyan index, amely csak a blokkok első rekordjára tartalmaz mutatót.",
+      "Kizárólag a rendezett adatállományokon használható index.",
+      "Olyan index, amelynek nincsenek indexblokkjai."
+    ],
+    "helyes_valasz": "Olyan index, amely minden egyes adatrekordra vonatkozóan tartalmaz egy (kulcs, mutató) bejegyzést.",
+    "magyarazat": "A sűrű indexben pontosan annyi bejegyzés van, ahány rekord az adatállományban található, így az adatállománynak nem kell rendezettnek lennie."
+  },
+  {
+    "id": 29,
+    "fejezet": "04_Tárolásszervezés_Indexelés_Bfa",
+    "kerdes": "Mi a ritka index (sparse index) definíciója és feltétele?",
+    "opciok": [
+      "Csak bizonyos adatrekordokra (általában a blokkok első rekordjára) tartalmaz bejegyzést, és megköveteli az adatállomány rendezettségét.",
+      "Minden rekordra tartalmaz bejegyzést, és nem igényli a rendezettséget.",
+      "Kizárólag törölt rekordokra mutat.",
+      "Olyan index, amely nem tárolható memóriában."
+    ],
+    "helyes_valasz": "Csak bizonyos adatrekordokra (általában a blokkok első rekordjára) tartalmaz bejegyzést, és megköveteli az adatállomány rendezettségét.",
+    "magyarazat": "A ritka indexben annyi rekord van, ahány adatblokk; működésének elengedhetetlen feltétele az adatrekordok kulcs szerinti rendezettsége."
+  },
+  {
+    "id": 30,
+    "fejezet": "04_Tárolásszervezés_Indexelés_Bfa",
+    "kerdes": "Hogyan tér el a sűrű és a ritka index kezelése új blokk létrehozásakor?",
+    "opciok": [
+      "Sűrű index esetén nincs teendő az indexben, míg ritka index esetén beszúrási műveletet kell végrehajtani az indexen.",
+      "Sűrű indexnél törölni kell az indexet, ritka indexnél nincs teendő.",
+      "Mindkét index esetén újra kell építeni a teljes táblát.",
+      "Ritka indexnél nincs teendő, sűrű indexnél új blokkot kell törölni."
+    ],
+    "helyes_valasz": "Sűrű index esetén nincs teendő az indexben, míg ritka index esetén beszúrási műveletet kell végrehajtani az indexen.",
+    "magyarazat": "Új adatblokk létrejöttekor a ritka indexbe új (kulcs, mutató) bejegyzést kell beszúrni az új blokk első rekordjára mutatva."
+  },
+  {
+    "id": 31,
+    "fejezet": "04_Tárolásszervezés_Indexelés_Bfa",
+    "kerdes": "Rekord beszúrásakor milyen művelet történik sűrű, illetve ritka index esetén?",
+    "opciok": [
+      "Sűrű indexnél mindig beszúrás történik; ritka indexnél csak akkor van módosítás, ha a blokk első rekordja megváltozik.",
+      "Sűrű indexnél nincs művelet; ritka indexnél mindig új index jön létre.",
+      "Mindkét esetben teljes index-újraépítés szükséges.",
+      "Sűrű indexnél törlés, ritka indexnél beszúrás történik."
+    ],
+    "helyes_valasz": "Sűrű indexnél mindig beszúrás történik; ritka indexnél csak akkor van módosítás, ha a blokk első rekordja megváltozik.",
+    "magyarazat": "Sűrű indexnél az új rekord miatt új indexbejegyzés kell, míg ritka indexnél csak akkor módosul az index, ha a beszúrt rekord a blokk élére kerül."
+  },
+  {
+    "id": 32,
+    "fejezet": "04_Tárolásszervezés_Indexelés_Bfa",
+    "kerdes": "Mi az elsődleges index (primary index) fő tulajdonsága?",
+    "opciok": [
+      "Meghatározza az adatrekordok fizikai elhelyezését a lemezen, és egy táblához szigorúan csak EGY elsődleges index tartozhat.",
+      "Független a rekordok elhelyezésétől, és korlátlan számban hozható létre.",
+      "Kizárólag szöveges mezőkre hozható létre.",
+      "Minden törléskor automatikusan megsemmisül."
+    ],
+    "helyes_valasz": "Meghatározza az adatrekordok fizikai elhelyezését a lemezen, és egy táblához szigorúan csak EGY elsődleges index tartozhat.",
+    "magyarazat": "Az elsődleges index kulcsértéke dönt a rekordok fizikai sorrendjéről a tárolón, így értelemszerűen csak egyetlen elsődleges index létezhet táblánként."
+  },
+  {
+    "id": 33,
+    "fejezet": "04_Tárolásszervezés_Indexelés_Bfa",
+    "kerdes": "Mi a másodlagos index (secondary index) fő tulajdonsága?",
+    "opciok": [
+      "Független a rekordok fizikai elhelyezésétől, és egy táblához TÖBB másodlagos index is létrehozható.",
+      "Meghatározza a rekordok fizikai sorrendjét a lemezen.",
+      "Csak egyetlen másodlagos index hozható létre táblánként.",
+      "Kizárólag az adatbázis-kezelő leállítása után futtatható."
+    ],
+    "helyes_valasz": "Független a rekordok fizikai elhelyezésétől, és egy táblához TÖBB másodlagos index is létrehozható.",
+    "magyarazat": "A másodlagos indexek alternatív keresési útvonalakat biztosítanak tetszőleges oszlopokra, a fizikai sorrend befolyásolása nélkül."
+  },
+  {
+    "id": 34,
+    "fejezet": "04_Tárolásszervezés_Indexelés_Bfa",
+    "kerdes": "Mi a többszintű indexek működési elve?",
+    "opciok": [
+      "Az index rekordjaira egy újabb indexet építünk; a második és további szintek MINDIG ritka indexek.",
+      "Minden szinten sűrű indexet hozunk létre a teljes táblára.",
+      "Az indexeket összefűzzük egyetlen nagy halom fájllá.",
+      "A többszintű indexek törlik az elsődleges indexeket."
+    ],
+    "helyes_valasz": "Az index rekordjaira egy újabb indexet építünk; a második és további szintek MINDIG ritka indexek.",
+    "magyarazat": "Ha maga az index is túl nagyra nő, annak blokkjaira újabb (ritka) indexszintet építünk a keresési lépésszám csökkentésére."
+  },
+  {
+    "id": 35,
+    "fejezet": "04_Tárolásszervezés_Indexelés_Bfa",
+    "kerdes": "Mi a B-fa (B-tree) definíciója és építkezési iránya?",
+    "opciok": [
+      "Kiegyensúlyozott keresőfa, amely alulról felfelé építkezik a középső elemek kiemelésével.",
+      "Kiegyensúlyozatlan bináris fa, amely felülről lefelé építkezik.",
+      "Olyan fa, amelynek nincsenek levelei, csak gyökere.",
+      "Egyetlen lemezblokkból álló statikus tömb."
+    ],
+    "helyes_valasz": "Kiegyensúlyozott keresőfa, amely alulról felfelé építkezik a középső elemek kiemelésével.",
+    "magyarazat": "A B-fák dinamikus, alulról felfelé építkező kiegyensúlyozott fák, amelyeket háttértárak hatékony elérésére terveztek."
+  },
+  {
+    "id": 36,
+    "fejezet": "04_Tárolásszervezés_Indexelés_Bfa",
+    "kerdes": "Hol találhatók az adatrekordok/kulcsok és a mutatók a B-fa struktúrájában?",
+    "opciok": [
+      "Az adatrekordok/kulcsok a levelekben vannak; a belső pontokban keresést informáló kulcsok és mutatók találhatók.",
+      "Minden adatrekord a gyökérpontban tárolódik.",
+      "A levelek csak mutatókat tartalmaznak, adatrekordokat nem.",
+      "A belső pontok teljesen üresek."
+    ],
+    "helyes_valasz": "Az adatrekordok/kulcsok a levelekben vannak; a belső pontokban keresést informáló kulcsok és mutatók találhatók.",
+    "magyarazat": "A B-fa belső csúcsai az elágazásokat irányítják, míg a tényleges adatrekordokra mutató kulcsok a legalsó szinten, a levelekben helyezkednek el."
+  },
+  {
+    "id": 37,
+    "fejezet": "04_Tárolásszervezés_Indexelés_Bfa",
+    "kerdes": "Milyen elemeket tartalmaz egy B-fa blokkja az n paraméter alapján?",
+    "opciok": [
+      "n darab keresési kulcsot és n + 1 darab mutatót.",
+      "n^2 darab kulcsot és n darab mutatót.",
+      "Pontosan 1 kulcsot és n darab mutatót.",
+      "2n darab kulcsot mutatók nélkül."
+    ],
+    "helyes_valasz": "n darab keresési kulcsot és n + 1 darab mutatót.",
+    "magyarazat": "Egy n paraméterű B-fa csomópontjában legfeljebb n kulcsérték található, amelyek n+1 részfára vagy rekordra mutató mutatót választanak el."
+  },
+  {
+    "id": 38,
+    "fejezet": "04_Tárolásszervezés_Indexelés_Bfa",
+    "kerdes": "Milyen a B-fa leveleinek belső szerkezete és összekapcsolása?",
+    "opciok": [
+      "Mutatókat tartalmaz a rekordokhoz, valamint egy mutatót a következő levélblokkhoz (balról jobbra növekvő kulcsokkal).",
+      "Kizárólag visszafele mutató mutatókat tartalmaz a gyökérhez.",
+      "Minden levél független egymástól és nincsenek összekötve.",
+      "A levelek kulcsai jobbról balra csökkenő sorrendben állnak."
+    ],
+    "helyes_valasz": "Mutatókat tartalmaz a rekordokhoz, valamint egy mutatót a következő levélblokkhoz (balról jobbra növekvő kulcsokkal).",
+    "magyarazat": "A levelekben lévő rekordmutatók mellett a levélblokkok láncolva vannak a következő levélre mutatva, megkönnyítve a tartományalapú (range) lekérdezéseket."
+  }
+]
