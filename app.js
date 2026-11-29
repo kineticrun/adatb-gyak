@@ -15,7 +15,7 @@ const CONFIG = {
   ],
 
   PRACTICE_INSTANT_FEEDBACK: true,
-  MODULES_FOLDER: "modulok",
+  MODULES_FOLDER: "models",
   MODULE_FILE_COUNT: 6
 };
 
